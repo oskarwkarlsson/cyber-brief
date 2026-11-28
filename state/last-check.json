@@ -1,5 +1,5 @@
 {
- "last_check": "2026-11-28T18:30:00+01:00",
+ "last_check": "2026-11-29T00:30:00+01:00",
  "last_daily": "2026-11-27T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1315,7 +1315,10 @@
   "Intraday 2026-11-28-0630",
   "Cendyn eInsight CRM breach Nov 20-23",
   "Rosewood Hotels targeted phishing troyhunt",
-  "Intraday 2026-11-28-1830 silent"
+  "Intraday 2026-11-28-1830 silent",
+  "Intraday 2026-11-29-0030",
+  "College Board breach Artex CSS Profile Nov 27",
+  "Rhysida Gibson Hill Chaparral Software claim"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
