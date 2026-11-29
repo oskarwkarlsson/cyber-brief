@@ -1,6 +1,6 @@
 {
- "last_check": "2026-11-29T00:30:00+01:00",
- "last_daily": "2026-11-27T06:30:00+01:00",
+ "last_check": "2026-11-29T06:30:00+01:00",
+ "last_daily": "2026-11-29T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
   "CVE-2026-109619",
@@ -1318,7 +1318,19 @@
   "Intraday 2026-11-28-1830 silent",
   "Intraday 2026-11-29-0030",
   "College Board breach Artex CSS Profile Nov 27",
-  "Rhysida Gibson Hill Chaparral Software claim"
+  "Rhysida Gibson Hill Chaparral Software claim",
+  "Daily 2026-11-29",
+  "DWP cyberattack confirmed Nov 28",
+  "Korea Post breach 113855",
+  "Cacti 1.2.31 patch merged Nov 28",
+  "Booba ransomware water plant ThreatDown",
+  "ByteToBreach eCitizen Kenya claim",
+  "Qilin Thomas More Belgium",
+  "vx DDoS Thanksgiving Level 5 Black",
+  "Black Hat Beyond Seccomp",
+  "AlexMartin new potential",
+  "joetidy new potential",
+  "ThreatDown MDR new potential"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
