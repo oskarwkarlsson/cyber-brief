@@ -1,5 +1,5 @@
 {
- "last_check": "2026-11-29T06:30:00+01:00",
+ "last_check": "2026-11-29T12:30:00+01:00",
  "last_daily": "2026-11-29T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1330,7 +1330,10 @@
   "Black Hat Beyond Seccomp",
   "AlexMartin new potential",
   "joetidy new potential",
-  "ThreatDown MDR new potential"
+  "ThreatDown MDR new potential",
+  "Intraday 2026-11-29-1230 silent",
+  "Air Force Cloud One critical parts not impacted SecurityWeek Nov 29",
+  "Cacti fixes merged all branches 1.2.32 pending"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
