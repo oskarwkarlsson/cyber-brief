@@ -1,5 +1,5 @@
 {
- "last_check": "2026-11-30T06:30:00+01:00",
+ "last_check": "2026-11-30T12:30:00+01:00",
  "last_daily": "2026-11-30T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1364,7 +1364,17 @@
   "vx AhnLab credit",
   "NUKIB_CZ new potential",
   "PeckShieldAlert new potential",
-  "rthk_enews new potential"
+  "rthk_enews new potential",
+  "Intraday 2026-11-30-1230",
+  "easyDNS breach AWS keys Nov 25-26",
+  "Jagex RuneScape breach Nov 28",
+  "Godfather Tech CloudSEK",
+  "GHSA-7h7w-m82c-x2xg RubyGems",
+  "CVE-2026-124286",
+  "Boston Scientific 177000 SecurityWeek",
+  "CHU Bordeaux Scarlettgroup 747GB claim",
+  "INC Porter Engineering claim",
+  "Com leader 14.5 years"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
