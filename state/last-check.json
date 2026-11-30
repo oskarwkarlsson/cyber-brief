@@ -1,5 +1,5 @@
 {
- "last_check": "2026-11-30T18:30:00+01:00",
+ "last_check": "2026-12-01T00:30:00+01:00",
  "last_daily": "2026-11-30T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1386,7 +1386,22 @@
   "Russian Post psychiatric ruling",
   "College Board ARTEX NPR",
   "Czech portals offline Nov 30",
-  "Anthropic RSA rumor KimZetter"
+  "Anthropic RSA rumor KimZetter",
+  "KEV CVE-2026-61500 HFS Nov 30",
+  "KEV CVE-2026-125160 TYPO3 Nov 30",
+  "CVE-2026-125160",
+  "Cacti 4HTTP2SHELL exploited Nov 27 Previdian",
+  "Ghana banks cyberattacks Nov 30",
+  "UltraMob Robco App Store",
+  "CyberAv3ngers Unit42 Nov 30",
+  "Unit42 Microsoft Store trojanized authenticators",
+  "Weight2Shell CertiK",
+  "Turnitin update Nov 30",
+  "pCloud encrypted vaults Nov 30",
+  "Google search history AI training opt-out",
+  "Wiz Workstation Sensor",
+  "Osservatorio Nessuno new potential",
+  "Intraday 2026-12-01-0030"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
