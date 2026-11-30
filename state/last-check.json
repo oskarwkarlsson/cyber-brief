@@ -1,5 +1,5 @@
 {
- "last_check": "2026-11-30T12:30:00+01:00",
+ "last_check": "2026-11-30T18:30:00+01:00",
  "last_daily": "2026-11-30T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1374,7 +1374,19 @@
   "Boston Scientific 177000 SecurityWeek",
   "CHU Bordeaux Scarlettgroup 747GB claim",
   "INC Porter Engineering claim",
-  "Com leader 14.5 years"
+  "Com leader 14.5 years",
+  "Intraday 2026-11-30-1830",
+  "CVE-2026-125812",
+  "WP Rocket rocket_beacon",
+  "React2Keys",
+  "TrojanPony",
+  "JERA 428 items",
+  "Pacific Blue Cross",
+  "BilimClass second attack",
+  "Russian Post psychiatric ruling",
+  "College Board ARTEX NPR",
+  "Czech portals offline Nov 30",
+  "Anthropic RSA rumor KimZetter"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
