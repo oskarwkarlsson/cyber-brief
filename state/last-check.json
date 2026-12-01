@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-01T18:30:00+01:00",
+ "last_check": "2026-12-02T00:30:00+01:00",
  "last_daily": "2026-12-01T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1448,7 +1448,16 @@
   "NCSC PQC statement Dec 1",
   "Wiz Green Agent GA",
   "WhatsApp forced iOS update",
-  "Endor Labs new potential"
+  "Endor Labs new potential",
+  "Intraday 2026-12-02-0030",
+  "Microsoft CyberStrikeAI ISP intrusion Dec 1",
+  "Cook County Circuit Court cyberattack Thanksgiving",
+  "Retirement Systems of Alabama attempted cyberattack",
+  "PPLhost Unit42 BYOVSDLL",
+  "FBI startup founders fake VC crypto scam",
+  "Securitalia fine",
+  "VK dog app App Store",
+  "CrowdStrike Falcon AI agent re:Invent"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
