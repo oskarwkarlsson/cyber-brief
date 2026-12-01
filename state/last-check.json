@@ -1,6 +1,6 @@
 {
- "last_check": "2026-12-01T00:30:00+01:00",
- "last_daily": "2026-11-30T06:30:00+01:00",
+ "last_check": "2026-12-01T06:30:00+01:00",
+ "last_daily": "2026-12-01T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
   "CVE-2026-109619",
@@ -1401,7 +1401,27 @@
   "Google search history AI training opt-out",
   "Wiz Workstation Sensor",
   "Osservatorio Nessuno new potential",
-  "Intraday 2026-12-01-0030"
+  "Intraday 2026-12-01-0030",
+  "Movable Type CVE-2026-125615",
+  "JPCERT AT-2026-0036 Movable Type",
+  "Anthropic lattice ML-KEM ML-DSA papers Nov 30",
+  "CIRG statement 1",
+  "Cloudflare PQ still safe Dec 1",
+  "CISA AOF advisory Nov 30",
+  "Burnham DWP AI-enabled Nov 30",
+  "CERT-SE AI-assisted attacks Nov 30",
+  "RabbitMQ GHSA-cfvg-5q96-8mhm",
+  "GreedyRat XLab",
+  "ThreatBook CyberStrikeAI discontinued",
+  "SentinelLabs blinding LLM agents",
+  "Allstate outage second week",
+  "Cyber stocks rally Nov 30 Anthropic",
+  "HKCERT Linux kernel Dec 1",
+  "John Hammond water tower",
+  "Black Hat GitHub hacked talk",
+  "CIRG new potential",
+  "XLab new potential",
+  "Daily 2026-12-01"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
