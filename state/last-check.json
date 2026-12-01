@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-01T12:30:00+01:00",
+ "last_check": "2026-12-01T18:30:00+01:00",
  "last_daily": "2026-12-01T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1431,7 +1431,24 @@
   "Xerox UK QR labels domain",
   "Anthropic delays training Dec 1",
   "malwrhunterteam 82.114.182.29 panel",
-  "Access Now new potential"
+  "Access Now new potential",
+  "Intraday 2026-12-01-1830",
+  "TZRat ESET",
+  "JFrog HF Spaces fake cheats 3501",
+  "CVE-2026-136998",
+  "Docker Sandboxes kit key leak",
+  "CVE-2026-128050",
+  "Mirth Connect ICSMA-26-335-01",
+  "CVE-2026-125130",
+  "DCMTK ICSMA-26-335-02",
+  "WAGO OS Linux ICSA-26-335-01",
+  "CISA numerous AOF incidents Record Dec 1",
+  "EDK II Anthropic Google AI found Dec 1",
+  "NCSC AI step change blog Dec 1",
+  "NCSC PQC statement Dec 1",
+  "Wiz Green Agent GA",
+  "WhatsApp forced iOS update",
+  "Endor Labs new potential"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
