@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-02T18:30:00+01:00",
+ "last_check": "2026-12-03T00:30:00+01:00",
  "last_daily": "2026-12-02T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1516,7 +1516,14 @@
   "VoidShadow Squiblydoo",
   "malwrhunterteam fake Kaspersky panel Russia",
   "Dark Reading Artex GHSA-9fqx",
-  "Intraday 2026-12-02-1830"
+  "Intraday 2026-12-02-1830",
+  "Perplexity Cairn autonomous attacker Bedrock",
+  "Unit42 XiSe RAT",
+  "Unit42 GoldenGh0st msedge swap",
+  "Flock layoffs 28%",
+  "Tusk NSO full access",
+  "FBI Jamaican sweepstakes 9M",
+  "Intraday 2026-12-03-0030"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
