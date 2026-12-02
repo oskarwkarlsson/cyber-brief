@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-02T06:30:00+01:00",
+ "last_check": "2026-12-02T12:30:00+01:00",
  "last_daily": "2026-12-02T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1482,7 +1482,16 @@
   "Black Hat Zenity rogue agents",
   "Greek NCSA new potential",
   "Cyber Daily new potential",
-  "Initia second exploit unconfirmed"
+  "Initia second exploit unconfirmed",
+  "LifeStance Redwire leak Dec 2",
+  "Redwire ransomware",
+  "Osaic Wealth 3.3M breach",
+  "AISI Zero Energy range Astra",
+  "Armadin Artex rules of engagement",
+  "FBI Countershift",
+  "SASSA SRD API fraud BH Europe",
+  "malwrhunterteam 185.7.214.53 panel",
+  "Intraday 2026-12-02-1230"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
