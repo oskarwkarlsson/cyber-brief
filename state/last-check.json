@@ -1,6 +1,6 @@
 {
- "last_check": "2026-12-03T00:30:00+01:00",
- "last_daily": "2026-12-02T06:30:00+01:00",
+ "last_check": "2026-12-03T06:30:00+01:00",
+ "last_daily": "2026-12-03T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
   "CVE-2026-109619",
@@ -1523,7 +1523,20 @@
   "Flock layoffs 28%",
   "Tusk NSO full access",
   "FBI Jamaican sweepstakes 9M",
-  "Intraday 2026-12-03-0030"
+  "Intraday 2026-12-03-0030",
+  "Daily 2026-12-03",
+  "Microsoft SoftwareOK DeviceSync native backdoor Dec 2",
+  "Big tech PQC joint statement Dec 3",
+  "Foxconn confirms WhiteArmor $15M",
+  "Accenture INC confirmed single environment",
+  "Comparitech November 1122 ransomware",
+  "Krebs ID verification lawmakers probe Dec 2",
+  "HKCERT ChromeOS WebSphere Dec 3",
+  "John Hammond back video Dec 3",
+  "SANS healthcare summit Dec 2",
+  "SquiblydooBlog new potential",
+  "SecurityAura new potential",
+  "Cyber stocks close Dec 2"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
