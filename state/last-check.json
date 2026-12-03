@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-03T12:30:00+01:00",
+ "last_check": "2026-12-03T18:30:00+01:00",
  "last_daily": "2026-12-03T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1546,7 +1546,18 @@
   "NCSC PQC agility blog Dec 3",
   "vx POC GTFO PQC",
   "Windows PxHlpa64 boot issue",
-  "Intraday 2026-12-03-1230"
+  "Intraday 2026-12-03-1230",
+  "Huntress device code 305 tenants MH- ROADtools",
+  "BRED Banque Populaire breach Dec 2",
+  "MIOU Apiiro fake MCP Beretta",
+  "ReLeak Copilot Cato",
+  "Lunex Stealer ThreatDown JScript",
+  "NCSC Whitehouse encryption discovery Dec 3",
+  "UK ransomware payment ban Dec 3",
+  "Cloudflare PQ 2027",
+  "Wiz AIDR",
+  "Access Now Azerbaijan spyware Cloudflare",
+  "Intraday 2026-12-03-1830"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
