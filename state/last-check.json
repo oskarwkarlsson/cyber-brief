@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-04T06:30:00+01:00",
+ "last_check": "2026-12-04T12:30:00+01:00",
  "last_daily": "2026-12-04T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1588,7 +1588,18 @@
   "HKCERT Synology Dec 4",
   "SANS short think critically AI",
   "Island blog new potential",
-  "JPCERT CC Eyes new potential"
+  "JPCERT CC Eyes new potential",
+  "Intraday 2026-12-04-1230",
+  "CVE-2026-58072",
+  "CVE-2026-58073",
+  "Veeam SPC exploited Cyber Centre Dec 2",
+  "CVE-2026-137843",
+  "CVE-2026-93648",
+  "Rapid7 Zimbra nine flaws Dec 3",
+  "Acronis 1.9.4 downgrade advice",
+  "Chrome P-256 CA distrust lead",
+  "troyhunt UK ransom ban",
+  "CERT-SE v49"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
