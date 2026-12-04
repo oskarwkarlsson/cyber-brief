@@ -1,6 +1,6 @@
 {
- "last_check": "2026-12-04T00:30:00+01:00",
- "last_daily": "2026-12-03T06:30:00+01:00",
+ "last_check": "2026-12-04T06:30:00+01:00",
+ "last_daily": "2026-12-04T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
   "CVE-2026-109619",
@@ -1570,7 +1570,25 @@
   "EC Meta DSA scam ads",
   "Apiiro GitDoor 80000 commands",
   "troyhunt HIBP AI assistant purchase",
-  "Intraday 2026-12-04-0030"
+  "Intraday 2026-12-04-0030",
+  "Daily 2026-12-04",
+  "Woolworths 14M customer database Dec 4",
+  "DoorDash AI-powered breach Dec 3",
+  "CJDoor UAT-7810 cjdns",
+  "DevGating PyPI mailreader confext",
+  "Unit42 re-sent email rules phishing",
+  "Huntress AiTM kit 600 identities deck-luck",
+  "CVE-2026-47597",
+  "NVIDIA GPU root Stealthium",
+  "FBI Charlotte Safe Links vx",
+  "Cyber stocks rally Dec 3 NSA warning",
+  "Netskope 31% Dec 3",
+  "BTC two-year low NSA warning Dec 3",
+  "Wiz PQC readiness",
+  "HKCERT Synology Dec 4",
+  "SANS short think critically AI",
+  "Island blog new potential",
+  "JPCERT CC Eyes new potential"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
