@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-04T12:30:00+01:00",
+ "last_check": "2026-12-04T18:31:42+01:00",
  "last_daily": "2026-12-04T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1599,7 +1599,23 @@
   "Acronis 1.9.4 downgrade advice",
   "Chrome P-256 CA distrust lead",
   "troyhunt UK ransom ban",
-  "CERT-SE v49"
+  "CERT-SE v49",
+  "Intraday 2026-12-04-1830",
+  "TeamCity CVE-2026-136858 exploited watchTowr Dec 3",
+  "OpenEMR VulnCheck 8 exploited",
+  "CVE-2026-124469",
+  "CVE-2026-32238",
+  "Acquia breach Nov 2026",
+  "CoughingDown EagerBee HiveMind Kaspersky",
+  "Texas TCEQ cyberattack Dec 2026",
+  "Poland NIZP PZH incident Nov 30",
+  "Alibaba Cloud CLI agent prompts",
+  "Check Point Roblox YouTube extensions",
+  "CVE-2026-85259",
+  "Bito VS Code RCE chain",
+  "Daytwo PawsOnHips arrest",
+  "Chrome P-256 distrust confirmed Mar 2027",
+  "Cisco Sec-ACE benchmark"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
