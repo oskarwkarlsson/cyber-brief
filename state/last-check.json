@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-04T18:31:42+01:00",
+ "last_check": "2026-12-05T00:30:00+01:00",
  "last_daily": "2026-12-04T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1615,7 +1615,15 @@
   "Bito VS Code RCE chain",
   "Daytwo PawsOnHips arrest",
   "Chrome P-256 distrust confirmed Mar 2027",
-  "Cisco Sec-ACE benchmark"
+  "Cisco Sec-ACE benchmark",
+  "Intraday 2026-12-05-0030",
+  "G.SKILL website download hijack Dec 4",
+  "Prodigy Solutions Handala jail breach",
+  "CVE-2026-139934",
+  "CVE-2026-80325",
+  "CVE-2026-80326",
+  "DOJ AI guidance not general regulator",
+  "Bolton sentenced AOL Iran hack"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
