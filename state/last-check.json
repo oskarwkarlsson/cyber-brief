@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-05T18:30:00+01:00",
+ "last_check": "2026-12-06T00:30:00+01:00",
  "last_daily": "2026-12-04T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1636,7 +1636,14 @@
   "ClickUp C2 personaquests backdoor",
   "F5 Zenity 700M",
   "SecurityWeek UK ransomware ban Dec 5",
-  "CTM360 fake app store casino scams"
+  "CTM360 fake app store casino scams",
+  "Intraday 2026-12-06-0030",
+  "Anthropic OpenAI joint crypto statement Dec 5",
+  "Schneier P-256 broken source",
+  "Mixpanel breach Dec 2026 OSS vuln",
+  "MI6 Metreweli Doha Forum AI cyber",
+  "Mandiant ARTEX IR five layers",
+  "milecon pythonanywhere APT malwrhunter"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
