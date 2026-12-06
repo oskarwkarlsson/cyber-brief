@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-06T18:30:00+01:00",
+ "last_check": "2026-12-07T00:30:00+01:00",
  "last_daily": "2026-12-06T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1655,7 +1655,11 @@
   "Check 2026-12-06-1230 silent",
   "Left 4 Dead 2 source leak vx Dec 6",
   "NCSC Horne BBC Kuenssberg Dec 6",
-  "Check 2026-12-06-1830 silent"
+  "Check 2026-12-06-1830 silent",
+  "Principal Financial outage breach Dec 2",
+  "Liberty Mutual Redwire photo vendor Dec 6",
+  "ArtexPot BleepingComputer Dec 6",
+  "Intraday 2026-12-07-0030"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
