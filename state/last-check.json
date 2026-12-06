@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-06T12:30:00+01:00",
+ "last_check": "2026-12-06T18:30:00+01:00",
  "last_daily": "2026-12-06T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1654,7 +1654,8 @@
   "Mandiant five layers ARTEX",
   "Check 2026-12-06-1230 silent",
   "Left 4 Dead 2 source leak vx Dec 6",
-  "NCSC Horne BBC Kuenssberg Dec 6"
+  "NCSC Horne BBC Kuenssberg Dec 6",
+  "Check 2026-12-06-1830 silent"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
