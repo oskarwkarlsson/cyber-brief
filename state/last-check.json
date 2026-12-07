@@ -1,6 +1,6 @@
 {
- "last_check": "2026-12-07T00:30:00+01:00",
- "last_daily": "2026-12-06T06:30:00+01:00",
+ "last_check": "2026-12-07T06:30:00+01:00",
+ "last_daily": "2026-12-07T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
   "CVE-2026-109619",
@@ -1659,7 +1659,20 @@
   "Principal Financial outage breach Dec 2",
   "Liberty Mutual Redwire photo vendor Dec 6",
   "ArtexPot BleepingComputer Dec 6",
-  "Intraday 2026-12-07-0030"
+  "Intraday 2026-12-07-0030",
+  "CVE-2026-145693",
+  "Exchange OWA zero-day Dec 6",
+  "LG Energy Solution cyberattack Dec 6",
+  "LG CNS cloud PC breach Dec 6",
+  "NHN Cloud Gwangju GPU driver breach",
+  "Greece GSIS cyberattack Dec 4",
+  "Manulife HK app breach Dec 3",
+  "Empath Health Daixin 191k",
+  "Valar polydaic prompt routing",
+  "DataBreaches.net new potential",
+  "Exchange Team blog new potential",
+  "Sonnen-Gesundheitszentrum Bavaria lead",
+  "Daily 2026-12-07"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
