@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-07T12:30:00+01:00",
+ "last_check": "2026-12-07T18:30:00+01:00",
  "last_daily": "2026-12-07T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1683,7 +1683,16 @@
   "Woolworths KrimCo 10.3M sale claim",
   "Android 18 NFC fraud",
   "Agent plan prompt injection HNS",
-  "troyhunt breach velocity"
+  "troyhunt breach velocity",
+  "Intraday 2026-12-07-1830",
+  "CVE-2026-125690",
+  "TeamViewer TV-2026-1017",
+  "UNHCR iRHIS breach 660k",
+  "Unit42 index.md gitcopies IDPI 531 domains",
+  "LG Energy 7 of 15 plants restart",
+  "Greece Taxisnet password reset Dec 7",
+  "Method Security 140M Series B",
+  "Flare GTA VI lures sponsored"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
