@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-07T18:30:00+01:00",
+ "last_check": "2026-12-08T00:30:00+01:00",
  "last_daily": "2026-12-07T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1692,7 +1692,16 @@
   "LG Energy 7 of 15 plants restart",
   "Greece Taxisnet password reset Dec 7",
   "Method Security 140M Series B",
-  "Flare GTA VI lures sponsored"
+  "Flare GTA VI lures sponsored",
+  "Intraday 2026-12-08-0030",
+  "HashiCorp CI breach HCSEC-2026-64",
+  "Apereo CAS LLM-assisted CrowdStrike",
+  "Apple threat notifications Dec 7",
+  "GitHub fake Windows apps ClickFix Upstar",
+  "Unit42 Rust LLM tool-calling stealer",
+  "Cabal DoorDash ARTEX claim",
+  "Meta Australia 1.5M under-16",
+  "Dark Reading CODESYS 40 bugs"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
