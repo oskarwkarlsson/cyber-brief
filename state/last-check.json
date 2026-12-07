@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-07T06:30:00+01:00",
+ "last_check": "2026-12-07T12:30:00+01:00",
  "last_daily": "2026-12-07T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1672,7 +1672,18 @@
   "DataBreaches.net new potential",
   "Exchange Team blog new potential",
   "Sonnen-Gesundheitszentrum Bavaria lead",
-  "Daily 2026-12-07"
+  "Daily 2026-12-07",
+  "Intraday 2026-12-07-1230",
+  "DoorDash HIBP 274M The Cabal",
+  "SEVA laundering takedown BKA",
+  "CVE-2026-129817",
+  "Apache Submarine 9.8",
+  "Patchwork BADNEWS 123 orgs Group-IB",
+  "NRG Energy breach SEC Dec 2026",
+  "Woolworths KrimCo 10.3M sale claim",
+  "Android 18 NFC fraud",
+  "Agent plan prompt injection HNS",
+  "troyhunt breach velocity"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
