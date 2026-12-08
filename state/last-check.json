@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-08T12:30:00+01:00",
+ "last_check": "2026-12-08T18:30:00+01:00",
  "last_daily": "2026-12-08T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1734,7 +1734,17 @@
   "Linux 2300 CVEs CVE-2026-143532 THN lead",
   "NCSC SIM swap blog Dec 8",
   "Google 75k bug SecurityWeek",
-  "StepSecurity HashiCorp six payloads update"
+  "StepSecurity HashiCorp six payloads update",
+  "Intraday 2026-12-08-1830",
+  "Munich Re offline Dec 2026",
+  "Latitude.sh VM shutdown Megaport halt",
+  "Transnet Port Terminals force majeure NAVIS",
+  "AGCO PTx cyberattack",
+  "NYCERS INC vendor breach",
+  "Cabal leaked Nestle data vx",
+  "malwrhunterteam MS-signed Azure C2 cloud-nsa",
+  "California AI safety bill Dec 2026",
+  "SecurityWeek Nov 2026 31 M&A"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
