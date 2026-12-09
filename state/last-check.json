@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-09T18:30:00+01:00",
+ "last_check": "2026-12-10T00:30:00+01:00",
  "last_daily": "2026-12-09T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1821,7 +1821,17 @@
   "Japan DPP breach 900",
   "Ivanti ITSM Previdian honeypot",
   "ApeChain native yield exploit Dec 2",
-  "Intraday 2026-12-09-1830"
+  "Intraday 2026-12-09-1830",
+  "HCP Terraform breach suspended Dec 9",
+  "NemesIIS TDGate FinalNimAgent",
+  "CVE-2026-52910",
+  "CVE-2026-23871 KEV Dec 9",
+  "Caspian Raven",
+  "IBC International Bancshares breach",
+  "Mister Shell RAT EtherRAT Unit42",
+  "Cloudflare security-audit skill",
+  "VPPA Supreme Court",
+  "Intraday 2026-12-10-0030"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
