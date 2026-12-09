@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-09T06:30:00+01:00",
+ "last_check": "2026-12-09T12:30:00+01:00",
  "last_daily": "2026-12-09T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1789,7 +1789,19 @@
   "troyhunt weekly 533",
   "vx bitcoin Cloudflare CEO",
   "Pluto Security new potential",
-  "Is It a Hack new potential"
+  "Is It a Hack new potential",
+  "CVE-2026-126124 Ivanti ITSM",
+  "CVE-2026-141275 Ivanti vTM",
+  "CVE-2026-142511 WatchGuard WSM",
+  "CVE-2026-93887 Firebox IKEv2",
+  "WatchGuard Dec 2026 46 CVEs",
+  "Emperador SystemKiller KSLDriver",
+  "iis2bleed RCE chain THN Dec 9",
+  "4WD Supacentre breach",
+  "SilverDaddies breach",
+  "UK National Cyber Action Plan launched Dec 9",
+  "Microsoft PxHlpa64 boot fix Dec 9",
+  "Wiz LiveOverflow live hacking Dec 9"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
