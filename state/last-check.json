@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-09T12:30:00+01:00",
+ "last_check": "2026-12-09T18:30:00+01:00",
  "last_daily": "2026-12-09T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1801,7 +1801,27 @@
   "SilverDaddies breach",
   "UK National Cyber Action Plan launched Dec 9",
   "Microsoft PxHlpa64 boot fix Dec 9",
-  "Wiz LiveOverflow live hacking Dec 9"
+  "Wiz LiveOverflow live hacking Dec 9",
+  "CVE-2026-145717",
+  "F5 BIG-IP APM VDI zero-day",
+  "CVE-2026-131530",
+  "Cisco SEG Anti-Spam root",
+  "CVE-2026-144435",
+  "F5 AI Guardrails SSRF KEV",
+  "NemesIIS KEV add Unit42 exploited Dec 9",
+  "TURNTAG",
+  "Struvite",
+  "Claude Cowork Cyera escape",
+  "Dolos image prompt injection",
+  "Unit42 malicious GEO casino injections",
+  "gVisor Xint four-bug chain",
+  "zeroday.cloud Dec 9 containerd Redis NVIDIA",
+  "Kimi K3.1 Pro AISI Mythos",
+  "CVE-2026-136270",
+  "Japan DPP breach 900",
+  "Ivanti ITSM Previdian honeypot",
+  "ApeChain native yield exploit Dec 2",
+  "Intraday 2026-12-09-1830"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
