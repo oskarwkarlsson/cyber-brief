@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-10T18:30:00+01:00",
+ "last_check": "2026-12-11T00:30:00+01:00",
  "last_daily": "2026-12-10T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1875,7 +1875,24 @@
   "zeroday.cloud day 2 PostgreSQL gVisor kernel",
   "Raskin FBI Patel letter",
   "CISA NemesIIS alert Dec 10",
-  "troyhunt offshoring"
+  "troyhunt offshoring",
+  "Intraday 2026-12-11-0030",
+  "CVE-2026-105519",
+  "IIS OOB zero-day Dec 10",
+  "PLUME CASTLE FLASHHILL COLDSTART",
+  "CVE-2026-56164",
+  "Contracon 238 FortiGate SOCRadar",
+  "Paragon Thailand Natthaphong Citizen Lab",
+  "CVE-2026-140097 Vite Unit42",
+  "orjson CVE-2026-111182",
+  "CVE-2026-149137",
+  "CVE-2026-142383",
+  "Nigeria border control vx",
+  "Unit42 Resent phishing",
+  "CrowdStrike Agents of Chaos",
+  "National Cyber Director nominee hearing",
+  "TRACE Act",
+  "Chainalysis HK 0% crypto tax"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
@@ -1883,6 +1900,7 @@
   "Aikido DeepSite Hugging Face Spaces phishing 42 pages 28 brands",
   "TrendAI BYOD ransomware group profile",
   "Arctic Wolf Edgecution-like Teams wave Edge extension Python backdoor",
-  "Dark Reading glucose monitor bugs fatal overdoses (Dec 10)"
+  "Dark Reading glucose monitor bugs fatal overdoses (Dec 10)",
+  "THN ThreatsDay Dec 10: NVIDIA zero-click RCE CVSS 9.8, Melofee rootkit, IkonRAT supply chain, DEUTZ update compromise (verify)"
  ]
 }
