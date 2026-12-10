@@ -1,6 +1,6 @@
 {
- "last_check": "2026-12-10T00:30:00+01:00",
- "last_daily": "2026-12-09T06:30:00+01:00",
+ "last_check": "2026-12-10T06:30:00+01:00",
+ "last_daily": "2026-12-10T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
   "CVE-2026-109619",
@@ -1831,7 +1831,24 @@
   "Mister Shell RAT EtherRAT Unit42",
   "Cloudflare security-audit skill",
   "VPPA Supreme Court",
-  "Intraday 2026-12-10-0030"
+  "Intraday 2026-12-10-0030",
+  "Daily 2026-12-10",
+  "Talos NemesIIS IIS2Bleed Dec 10",
+  "CrowdStrike NemesIIS machine keys persistence",
+  "JPCERT AI resource hijacking Bedrock EC2 Claude Code",
+  "JPCERT midterm AI attack infra",
+  "MISP-SE private sector",
+  "CISA 2015 NDAA lame duck Dec 9",
+  "Stop CSAM NDAA",
+  "Cyber stocks Dec 9 drop",
+  "Wiz OpenVEX",
+  "John Hammond nemesIIS",
+  "SANS zero-day AI layers short",
+  "wiz zeroday.cloud day 1 6.5M",
+  "SwiftOnSecurity DFIR founders",
+  "Dragos new potential",
+  "Cyera new potential",
+  "Symantec Threat Hunter new potential"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
