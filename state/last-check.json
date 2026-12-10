@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-10T12:30:00+01:00",
+ "last_check": "2026-12-10T18:30:00+01:00",
  "last_daily": "2026-12-10T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1861,14 +1861,27 @@
   "Queensland DoJ phishing human error",
   "Xage 65M",
   "Cloudflare 1.1.1.1 Belgium withdrawal",
-  "Windows Preview BEN.DLL"
+  "Windows Preview BEN.DLL",
+  "Intraday 2026-12-10-1830",
+  "CVE-2026-147577",
+  "FG-IR-26-290 FortiManager exploited",
+  "CVE-2026-149136",
+  "CVE-2026-0342",
+  "TeamCity KEV Dec 10",
+  "Chaos takedown Lower Saxony Dec 10",
+  "Labour Party cyber incident Dec 10",
+  "Nestle confirms breach Dec 10",
+  "Use-After-Rebirth CVE-2026-143204 CVE-2026-143466",
+  "zeroday.cloud day 2 PostgreSQL gVisor kernel",
+  "Raskin FBI Patel letter",
+  "CISA NemesIIS alert Dec 10",
+  "troyhunt offshoring"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
   "Forescout BankWeaver Temenos Quantum Fabric FabricShell FabricShadow (Nov 19)",
   "Aikido DeepSite Hugging Face Spaces phishing 42 pages 28 brands",
   "TrendAI BYOD ransomware group profile",
-  "Arctic Wolf Edgecution-like Teams wave Edge extension Python backdoor",
-  "Dark Reading glucose monitor bugs fatal overdoses (Dec 10)"
+  "Arctic Wolf Edgecution-like Teams wave Edge extension Python backdoor"
  ]
 }
