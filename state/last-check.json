@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-10T06:30:00+01:00",
+ "last_check": "2026-12-10T12:30:00+01:00",
  "last_daily": "2026-12-10T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1848,13 +1848,27 @@
   "SwiftOnSecurity DFIR founders",
   "Dragos new potential",
   "Cyera new potential",
-  "Symantec Threat Hunter new potential"
+  "Symantec Threat Hunter new potential",
+  "Intraday 2026-12-10-1230",
+  "Changi Airport 1.7M passport breach",
+  "2027 Dataleaks Monash IVF 18395 Sunday deadline",
+  "2027 Dataleaks 21 victims Australian health",
+  "US unemployment 17 states DoL probe",
+  "CVE-2026-137827",
+  "Apache httpd 2.4.72",
+  "Huntress NemesIIS 1300 hosts",
+  "ASD NemesIIS Queensland compromise",
+  "Queensland DoJ phishing human error",
+  "Xage 65M",
+  "Cloudflare 1.1.1.1 Belgium withdrawal",
+  "Windows Preview BEN.DLL"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
   "Forescout BankWeaver Temenos Quantum Fabric FabricShell FabricShadow (Nov 19)",
   "Aikido DeepSite Hugging Face Spaces phishing 42 pages 28 brands",
   "TrendAI BYOD ransomware group profile",
-  "Arctic Wolf Edgecution-like Teams wave Edge extension Python backdoor"
+  "Arctic Wolf Edgecution-like Teams wave Edge extension Python backdoor",
+  "Dark Reading glucose monitor bugs fatal overdoses (Dec 10)"
  ]
 }
