@@ -1,6 +1,6 @@
 {
- "last_check": "2026-12-11T00:30:00+01:00",
- "last_daily": "2026-12-10T06:30:00+01:00",
+ "last_check": "2026-12-11T06:30:00+01:00",
+ "last_daily": "2026-12-11T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
   "CVE-2026-109619",
@@ -1892,7 +1892,19 @@
   "CrowdStrike Agents of Chaos",
   "National Cyber Director nominee hearing",
   "TRACE Act",
-  "Chainalysis HK 0% crypto tax"
+  "Chainalysis HK 0% crypto tax",
+  "Daily 2026-12-11",
+  "JPCERT NemesIIS Japan exploited Dec 11",
+  "NemesIIS KEV ransomware Known",
+  "Cyber stocks Dec 10 drop",
+  "Border systems passport flaws 6 countries Wired",
+  "Offensive AI agents video games Dark Reading",
+  "Project Zero zlib",
+  "SANS PQC short Dec 10",
+  "Wiz Dev Companion",
+  "Cloudflare Cloud Workload Security",
+  "citizenlab new potential",
+  "yarden_shafir new potential"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
