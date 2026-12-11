@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-11T12:30:00+01:00",
+ "last_check": "2026-12-11T18:30:00+01:00",
  "last_daily": "2026-12-11T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1917,7 +1917,22 @@
   "CVE-2026-141123",
   "Citrix NetScaler Dec 10 batch",
   "GitLab ai-context hidden block Mubelotix",
-  "Etherscape Intel INT31"
+  "Etherscape Intel INT31",
+  "Intraday 2026-12-11-1830",
+  "Czech Interior Ministry attack Dec 10",
+  "Avant 10.98M breach N0n",
+  "Secret Blizzard ShadowWraith FrostyStash FrostyMorph",
+  "IIS2Bleed probing Previdian Dec 11",
+  "NemesIIS Huntress 3247 servers",
+  "GitHub customer data GHES signing key Dec 11",
+  "FL Studio 2026.2 flp RCE",
+  "Runa gift card losses Dec 11",
+  "CISA agentic SI guidance update Dec 11",
+  "CERT-SE v50",
+  "Hydration 2.23M Dec 3",
+  "troyhunt Gumtree breach",
+  "Wiz Supply Chain Gateway",
+  "Pentera Apps AI agent"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
