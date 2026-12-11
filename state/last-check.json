@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-11T18:30:00+01:00",
+ "last_check": "2026-12-12T00:30:00+01:00",
  "last_daily": "2026-12-11T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1932,7 +1932,16 @@
   "Hydration 2.23M Dec 3",
   "troyhunt Gumtree breach",
   "Wiz Supply Chain Gateway",
-  "Pentera Apps AI agent"
+  "Pentera Apps AI agent",
+  "Intraday 2026-12-12-0030",
+  "Ryanair APEXX 500k Dec 11",
+  "ARTEX NemesIIS Microsoft Dec 11",
+  "CVE-2026-140097 KEV Dec 11",
+  "Unit42 pirated software 950MB loaders",
+  "Principal still down class action Dec 11",
+  "DHS OIG CISA CDM untested",
+  "NASEM Cyber Force",
+  "NightmareEclipse"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
