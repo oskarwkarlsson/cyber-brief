@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-12T06:30:00+01:00",
+ "last_check": "2026-12-12T12:30:00+01:00",
  "last_daily": "2026-12-11T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1947,7 +1947,15 @@
   "OXLoader Sabsik opengl32sw",
   "Inception Pizza Hut claim",
   "Microsoft ARTEX beyond patching blog Dec 11",
-  "CrowdStrike ARTEX lab recreation"
+  "CrowdStrike ARTEX lab recreation",
+  "Intraday 2026-12-12-1230",
+  "Hylo 9.86M hyUSD Dec 11",
+  "HashiCorp HCP Terraform customers affected Dec 11",
+  "Jet2 APEXX 75k",
+  "Wizz Air account breach Dec 10",
+  "NemesIIS 103 US gov sites 1ZRR4H",
+  "GitHub bug bounty ~1M AI",
+  "Commonwealth Bank app outage Dec 12"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
