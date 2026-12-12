@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-12T00:30:00+01:00",
+ "last_check": "2026-12-12T06:30:00+01:00",
  "last_daily": "2026-12-11T06:30:00+01:00",
  "seen": [
   "CVE-2026-109618",
@@ -1941,7 +1941,13 @@
   "Principal still down class action Dec 11",
   "DHS OIG CISA CDM untested",
   "NASEM Cyber Force",
-  "NightmareEclipse"
+  "NightmareEclipse",
+  "Intraday 2026-12-12-0630",
+  "TonRAT TON NFT hospitality Unit42 Dec 11",
+  "OXLoader Sabsik opengl32sw",
+  "Inception Pizza Hut claim",
+  "Microsoft ARTEX beyond patching blog Dec 11",
+  "CrowdStrike ARTEX lab recreation"
  ],
  "pending_leads": [
   "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
