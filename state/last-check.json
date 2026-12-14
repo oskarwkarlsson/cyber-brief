@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-14T12:30:00+01:00",
+  "last_check": "2026-12-14T18:30:00+01:00",
   "last_daily": "2026-12-14T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2049,7 +2049,22 @@
     "Mitel MiCollab revised hardening script Dec 10",
     "India SIM binding messaging Jan 2027",
     "AP Trump memo state grants Dec 14",
-    "Intraday 2026-12-14-1230"
+    "Intraday 2026-12-14-1230",
+    "Akira takedown Dec 9 Europol",
+    "zotero-mcp-server 0.18.1",
+    "AI Hulud Air Security",
+    "SoftSeal M365 spoofing Guardio",
+    "SSA suspends state UI connections",
+    "RadNet eRAD incidents SEC",
+    "MedCom 500k",
+    "Kazu arrest Morocco",
+    "Kryptos Logic Predator",
+    "EU sanctions Shahid Kaveh Dec 14",
+    "Chainalysis NFT marketplace drain Dec 14",
+    "New Look troyhunt",
+    "Vite exploited before CVE SecurityWeek",
+    "G7 SME statement",
+    "Intraday 2026-12-14-1830"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
