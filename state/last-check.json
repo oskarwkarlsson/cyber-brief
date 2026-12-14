@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-14T18:30:00+01:00",
+  "last_check": "2026-12-15T00:30:00+01:00",
   "last_daily": "2026-12-14T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2064,7 +2064,18 @@
     "New Look troyhunt",
     "Vite exploited before CVE SecurityWeek",
     "G7 SME statement",
-    "Intraday 2026-12-14-1830"
+    "Intraday 2026-12-14-1830",
+    "NemesIIS Autohunt worm ESET",
+    "DEUTZ SerDia updater AOF Microsoft",
+    "Field Effect DEUTZ VBS",
+    "Popup Maker feed supply chain",
+    "fastcore CVE-2026-65320",
+    "Unit42 Spectral LLM agent",
+    "SOCRadar NemesIIS 92 hosts",
+    "MSFT DART AI containment guidance",
+    "Cloudflare 8.6B AI compute deal",
+    "jsrailton exploit sales loophole",
+    "Intraday 2026-12-15-0030"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
