@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-14T06:30:00+01:00",
+  "last_check": "2026-12-14T12:30:00+01:00",
   "last_daily": "2026-12-14T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2039,7 +2039,17 @@
     "CVE-2026-151066",
     "CVE-2026-151073",
     "HKCERT F5 Dec 14",
-    "Newsweek unemployment status Dec 13"
+    "Newsweek unemployment status Dec 13",
+    "Etherscan NemesIIS IIS2Bleed breach Dec 14",
+    "Lupovis Vite _sw_rpc AI creds kit",
+    "Mailbird Next 4.38.2 supply chain",
+    "UK FSB Center 16 energy attribution Dec 14",
+    "Deloitte US payroll breach Sep 21",
+    "Infrawatch ARTEX 81 US gov servers",
+    "Mitel MiCollab revised hardening script Dec 10",
+    "India SIM binding messaging Jan 2027",
+    "AP Trump memo state grants Dec 14",
+    "Intraday 2026-12-14-1230"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
