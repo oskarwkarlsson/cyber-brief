@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-15T06:30:00+01:00",
+  "last_check": "2026-12-15T12:30:00+01:00",
   "last_daily": "2026-12-15T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2090,7 +2090,15 @@
     "STOP CSAM NDAA encryption",
     "Burke 31 minutes critical infra briefing",
     "vx law firms ransomware volume",
-    "Daily 2026-12-15"
+    "Daily 2026-12-15",
+    "Yotpo breach Barnes & Noble Paper Source",
+    "Redsys 500k cards Nov 30",
+    "HK eClass 800 schools hack",
+    "HK EPD WEEE donation system breach",
+    "Socket Firefox Banco do Brasil 19 add-ons",
+    "AhnLab NemesIIS Autohunt variant Korea",
+    "MS OOB hotpatch startup fix Dec 15",
+    "Intraday 2026-12-15-1230"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
