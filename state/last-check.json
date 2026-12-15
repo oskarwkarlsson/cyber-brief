@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-15T18:30:00+01:00",
+  "last_check": "2026-12-16T00:30:00+01:00",
   "last_daily": "2026-12-15T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2107,7 +2107,16 @@
     "Doppel 150M Series D",
     "Aurascape 55M Series B",
     "Microsoft code-signing certs malwrhunterteam Dec 15",
-    "CrowdStrike NemesIIS confirmed"
+    "CrowdStrike NemesIIS confirmed",
+    "CVE-2026-142119",
+    "CVE-2026-123903 KEV Dec 15",
+    "MetLife Group Benefits portals breach",
+    "Unit42 VSPMsg.dll Polygon smart contract ISO",
+    "Unit42 CL-CRI-1331 Inception ARTEX",
+    "VAPOR PANDA ARTEX 290 orgs CrowdStrike Dec 10",
+    "Wu Huagang Laos Mobile Tai Chang",
+    "Kryptos Logic Intellexa jsrailton",
+    "Intraday 2026-12-16-0030"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
