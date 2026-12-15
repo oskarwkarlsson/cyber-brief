@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-15T00:30:00+01:00",
-  "last_daily": "2026-12-14T06:30:00+01:00",
+  "last_check": "2026-12-15T06:30:00+01:00",
+  "last_daily": "2026-12-15T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
     "CVE-2026-109619",
@@ -2075,7 +2075,22 @@
     "MSFT DART AI containment guidance",
     "Cloudflare 8.6B AI compute deal",
     "jsrailton exploit sales loophole",
-    "Intraday 2026-12-15-0030"
+    "Intraday 2026-12-15-0030",
+    "Reuters NemesIIS NASA DOE USPTO victims",
+    "JPCERT AT-2026-0039 update Dec 15 reboot",
+    "Atlas Copco cyber incident Dec 14",
+    "Sundsvall email intrusion Dec 14",
+    "Bon Group ransomware Dec 12",
+    "TAFE NSW breach Dec 15",
+    "Woolworths 180M sales hit",
+    "Unit42 Booba Project CL-CRI-1316",
+    "Unit42 AsyncRAT WAV steganography",
+    "Wiz ZeroDay.Cloud 2026 results 810k",
+    "M365 Teams outage Dec 14",
+    "STOP CSAM NDAA encryption",
+    "Burke 31 minutes critical infra briefing",
+    "vx law firms ransomware volume",
+    "Daily 2026-12-15"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
