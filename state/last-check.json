@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-16T12:30:00+01:00",
+  "last_check": "2026-12-16T18:30:00+01:00",
   "last_daily": "2026-12-16T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2153,7 +2153,22 @@
     "CVE-2023-20867 ransomware flag Dec 15",
     "Virginia 8 systems breached Missouri emergency Dec 15",
     "Windows Hello Dec fix",
-    "Intraday 2026-12-16-1230"
+    "Intraday 2026-12-16-1230",
+    "FortiWeb CVE-2026-142383 exploited Lava Dec 16",
+    "Redis CI compromise Dec 14 APT key",
+    "Julia CI secrets second compromise Dec 2026",
+    "Pendlock Bitdefender",
+    "Keenadu BSI device warnings",
+    "Operation Fake Badge Group-IB",
+    "Hylo hyUSD 9.86M",
+    "Cyera 1B 20B",
+    "Gemini Titanium Wiz",
+    "NHS Scotland ICO fine 2024 ransomware",
+    "Czech PM systemic failure Dec 16",
+    "NCSC PQC guidance preview",
+    "PyGhost malwrhunterteam",
+    "StepSecurity potential",
+    "Intraday 2026-12-16-1830"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
