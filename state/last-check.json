@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-16T06:30:00+01:00",
+  "last_check": "2026-12-16T12:30:00+01:00",
   "last_daily": "2026-12-16T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2032,7 +2032,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmiljöverket AI FOI flood",
+    "Arbetsmilj\u00f6verket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2145,7 +2145,15 @@
     "malwrhunterteam Azure blob wmbupd.msi",
     "mysk_co potential",
     "Privacy Guides potential",
-    "Daily 2026-12-16"
+    "Daily 2026-12-16",
+    "CVE-2026-120017 SAP NetWeaver SAML exploited Onapsis",
+    "Oracle24Shell CVE-2026-127507",
+    "CVE-2026-127506 Oracle Text",
+    "RandReaper Rusty Boots ESET",
+    "CVE-2023-20867 ransomware flag Dec 15",
+    "Virginia 8 systems breached Missouri emergency Dec 15",
+    "Windows Hello Dec fix",
+    "Intraday 2026-12-16-1230"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
