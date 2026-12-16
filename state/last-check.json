@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-16T18:30:00+01:00",
+  "last_check": "2026-12-17T00:30:00+01:00",
   "last_daily": "2026-12-16T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2168,7 +2168,26 @@
     "NCSC PQC guidance preview",
     "PyGhost malwrhunterteam",
     "StepSecurity potential",
-    "Intraday 2026-12-16-1830"
+    "Intraday 2026-12-16-1830",
+    "CVE-2026-131524",
+    "Cisco ASA FTD VPN RCE exploited Nov",
+    "CVE-2026-145930",
+    "Dirty Wrap",
+    "Resy outage suspicious activity Dec 16",
+    "KEV 22 adds Dec 16",
+    "CVE-2026-41225",
+    "CVE-2026-86934",
+    "CVE-2025-29927 KEV",
+    "Hostelworld breach Dec 10",
+    "OMEGA breach 2017-2021",
+    "Australia 30 orgs national cabinet NSW Police",
+    "Douglas County Nebraska Omaha cyberattack",
+    "ThreatDown Weaxor 57 seconds",
+    "Unit42 AHKBot Looper trading installer",
+    "Unit42 wallet phishing advisory language",
+    "States sue AI developers Dec 16",
+    "vx DOJ NemesIIS claim",
+    "Intraday 2026-12-17-0030"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
