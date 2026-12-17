@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-17T06:30:00+01:00",
+  "last_check": "2026-12-17T12:30:00+01:00",
   "last_daily": "2026-12-17T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2216,7 +2216,17 @@
     "John Hammond AI Copilot leaking data",
     "CERT-EU blog new potential",
     "Gambit Security new potential",
-    "Daily 2026-12-17"
+    "Daily 2026-12-17",
+    "CVE-2026-151754 Barracuda ESG exploited Dec 16",
+    "CVE-2026-154269 Drupal JSON:API SA-CORE-2026-020",
+    "TA393 Bahamut Proofpoint Gulf",
+    "GhostBroker DarkSwordBroker ESET AuroraEx",
+    "Abbott 14.5M",
+    "PHP security release Dec 17",
+    "Irregular 200M 1.5B",
+    "EU plenary spyware ads Dec 17",
+    "NexCryptX-Agent malwrhunterteam",
+    "Intraday 2026-12-17-1230"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
