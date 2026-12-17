@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-17T12:30:00+01:00",
+  "last_check": "2026-12-17T18:30:00+01:00",
   "last_daily": "2026-12-17T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2226,7 +2226,22 @@
     "Irregular 200M 1.5B",
     "EU plenary spyware ads Dec 17",
     "NexCryptX-Agent malwrhunterteam",
-    "Intraday 2026-12-17-1230"
+    "Intraday 2026-12-17-1230",
+    "CVE-2026-151113",
+    "CVE-2026-150630",
+    "PHP mod_php critical RCE Dec 17",
+    "Candiru WeChat BADFRIEND zero-click",
+    "Redis Cloud 26 customer backups exfil",
+    "Skill rotsquatting Bloom Security",
+    "Silver Fox Belarus Kaspersky",
+    "jsDelivr WebRTC skimmer Reflectiz",
+    "Emperador Cucinelli Loro Piana confirm",
+    "Chainalysis 10B stolen 2026",
+    "Google FTC 1B Gemini children",
+    "TikTok DSA 1.91B",
+    "FISA 702 House 6-month",
+    "malwrhunterteam NK-China summit decoy",
+    "Intraday 2026-12-17-1830"
   ],
   "pending_leads": [
     "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
