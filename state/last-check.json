@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-17T18:30:00+01:00",
+  "last_check": "2026-12-18T00:30:00+01:00",
   "last_daily": "2026-12-17T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -1180,7 +1180,6 @@
     "John Hammond Minecraft Security Chicken",
     "SANS fireside day 2 Zero Prep",
     "ReversingLabs new potential",
-    "Eaton Zveare new potential",
     "Zveare border visa API flaws",
     "Kemp CPPA departure",
     "CERT-SE CTF 2026 facit",
@@ -2241,16 +2240,22 @@
     "TikTok DSA 1.91B",
     "FISA 702 House 6-month",
     "malwrhunterteam NK-China summit decoy",
-    "Intraday 2026-12-17-1830"
-  ],
-  "pending_leads": [
-    "Symantec CyberPower PowerPanel Business DC abuse (security.com, Nov 18)",
-    "Forescout BankWeaver Temenos Quantum Fabric FabricShell FabricShadow (Nov 19)",
-    "Aikido DeepSite Hugging Face Spaces phishing 42 pages 28 brands",
-    "TrendAI BYOD ransomware group profile",
-    "Arctic Wolf Edgecution-like Teams wave Edge extension Python backdoor",
-    "Dark Reading glucose monitor bugs fatal overdoses (Dec 10)",
-    "THN ThreatsDay Dec 10: NVIDIA zero-click RCE CVSS 9.8, Melofee rootkit, IkonRAT supply chain, DEUTZ update compromise (verify)",
-    "THN Dec 11: malicious Chrome extension hijacking bank transfers (verify)"
+    "Intraday 2026-12-17-1830",
+    "CVE-2026-143945",
+    "Node.js 26 JSON.parse RCE",
+    "CVE-2026-133146",
+    "PingAM KEV Dec 17",
+    "CISA KEV Dec 17 Barracuda Drupal PingAM",
+    "Booking.com third-party ID verification breach",
+    "Alberta cyberattack Azur 523GB",
+    "POLITICO Europe Belgian intel spyware",
+    "CVE-2026-89788 Project Hyenas ksmbd",
+    "Unit42 MSSQL DBCC WRITEPAGE xp_jvping",
+    "Unit42 JScript tax ZIP ScreenConnect",
+    "Cloudflare Tunnel ML-DSA-44 beta",
+    "Germany Keenadu Android alerts",
+    "MedusaLocker GSTN claim",
+    "LockBit 5 aumund.com claim",
+    "Intraday 2026-12-18-0030"
   ]
 }
