@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-18T06:30:00+01:00",
+  "last_check": "2026-12-18T12:30:00+01:00",
   "last_daily": "2026-12-18T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2268,6 +2268,26 @@
     "CERT-SE BM26-005 Cisco ASA FTD",
     "JPCERT-AT-2026-0040 Cisco ASA FTD",
     "Risky Business SOAPBOX114",
-    "Daily 2026-12-18"
+    "Daily 2026-12-18",
+    "CVE-2026-152654",
+    "SonicWall SMA1000 CVE-2026-152654",
+    "CVE-2026-138442",
+    "ServiceNow AI Platform CVE-2026-138442",
+    "CVE-2026-152070",
+    "CVE-2026-152079",
+    "Acronis Backup cPanel CVE-2026-152070 CVE-2026-152079",
+    "Apache Traffic Server 39 vulns Dec 2026",
+    "CVE-2026-150577",
+    "CVE-2026-150543",
+    "CVE-2026-150536",
+    "CVE-2026-128955",
+    "Dell System Update DSA-2026-553",
+    "Deloitte 389450 payroll breach disclosure Dec 2026",
+    "1Password fake LinkedIn interview SSH pivot RCA Dec 2026",
+    "Artem Revenskii Sector16 100 months DOJ",
+    "MedusaLocker Ibercaja Banco claim",
+    "Vortex TeamInc Caliburn claims",
+    "CERT-SE veckobrev v51 2026",
+    "Intraday 2026-12-18-1230"
   ]
 }
