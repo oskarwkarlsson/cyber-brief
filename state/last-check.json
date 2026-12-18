@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-18T18:30:00+01:00",
+  "last_check": "2026-12-19T00:30:00+01:00",
   "last_daily": "2026-12-18T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2304,6 +2304,23 @@
     "Iru fake Atlantic Council CBS News DotNetAgent",
     "Handsome Boy Hacking Club VAST Data claim",
     "2027 Dataleaks knightsplc.com claim",
-    "Intraday 2026-12-18-1830"
+    "Intraday 2026-12-18-1830",
+    "CISA KEV Dec 18 Mitel MISA-2026-0015 Acronis",
+    "CVE-2026-146888",
+    "CVE-2026-146879",
+    "CVE-2026-146868",
+    "CVE-2026-146859",
+    "CVE-2026-146857",
+    "CVE-2026-155117",
+    "CVE-2026-155111",
+    "CVE-2026-155112",
+    "FreshBooks outage security threat Dec 2026",
+    "Quest Diagnostics 2.45M SEC 8-K Dec 2026",
+    "1Password Chromium autofill height side-channel Terra",
+    "Unit42 ClickFix Unicode msiexec Azure30 Node.js Dec 2026",
+    "Elastic SUOMIRAT Rust worming backdoor KongTuke REF1732",
+    "Project Zero Linux IP RSS fragmentation CVE-2026-98432",
+    "Shiba City and County of Honolulu claim",
+    "Intraday 2026-12-19-0030"
   ]
 }
