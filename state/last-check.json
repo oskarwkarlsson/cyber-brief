@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-18T00:30:00+01:00",
-  "last_daily": "2026-12-17T06:30:00+01:00",
+  "last_check": "2026-12-18T06:30:00+01:00",
+  "last_daily": "2026-12-18T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
     "CVE-2026-109619",
@@ -2256,6 +2256,18 @@
     "Germany Keenadu Android alerts",
     "MedusaLocker GSTN claim",
     "LockBit 5 aumund.com claim",
-    "Intraday 2026-12-18-0030"
+    "Intraday 2026-12-18-0030",
+    "VMSA-2026-0012",
+    "CVE-2026-149556",
+    "CVE-2026-149557",
+    "CVE-2026-149558",
+    "CVE-2026-149565",
+    "SentinelLabs Incalmo ARTEX benchmark",
+    "EU 22nd Russia sanctions KuCoin Kyrgyzstan",
+    "Emperador Blackstone Bain eToro Chainstack claims",
+    "CERT-SE BM26-005 Cisco ASA FTD",
+    "JPCERT-AT-2026-0040 Cisco ASA FTD",
+    "Risky Business SOAPBOX114",
+    "Daily 2026-12-18"
   ]
 }
