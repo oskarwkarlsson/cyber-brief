@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-19T00:30:00+01:00",
+  "last_check": "2026-12-19T06:30:00+01:00",
   "last_daily": "2026-12-18T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
@@ -2321,6 +2321,11 @@
     "Elastic SUOMIRAT Rust worming backdoor KongTuke REF1732",
     "Project Zero Linux IP RSS fragmentation CVE-2026-98432",
     "Shiba City and County of Honolulu claim",
-    "Intraday 2026-12-19-0030"
+    "Intraday 2026-12-19-0030",
+    "Gala Games bridge exploit Dec 19 2026",
+    "AWS RDS Oracle 2026-225-AWS CVE-2026-127508",
+    "Thecabal USPS sample pack claim",
+    "Endzone Banlaw UCA General Insurance claims",
+    "Intraday 2026-12-19-0630"
   ]
 }
