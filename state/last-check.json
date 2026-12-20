@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-20T00:30:00+01:00",
-  "last_daily": "2026-12-18T06:30:00+01:00",
+  "last_check": "2026-12-20T06:30:00+01:00",
+  "last_daily": "2026-12-20T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
     "CVE-2026-109619",
@@ -2336,6 +2336,20 @@
     "Konami Style breach 2.24M accounts Dec 19 2026",
     "MetaEncryptor Savills PLC claim Dec 19 2026",
     "Qilin ExteNet Systems claim Dec 19 2026",
-    "Intraday 2026-12-19-1830"
+    "Intraday 2026-12-19-1830",
+    "alwaysdata-2026-12-15",
+    "shelly-cloud-2026-12-17",
+    "GHSA-39p9-7rfr-62r3",
+    "vllm-intel-gpu-ci-cvss-10",
+    "hostfall-qemu-10-2-1",
+    "CVE-2026-18204",
+    "CVE-2026-144214",
+    "panoptic-v2-2026-12-19",
+    "evaa-protocol-2026-12-19",
+    "palo-alto-clutch-security",
+    "azure-storage-outage-scan-rca",
+    "hk-48h-breach-rule-2026-12",
+    "cert-se-veckobrev-v51",
+    "daily-2026-12-20"
   ]
 }
