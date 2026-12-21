@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-21T00:30:00+01:00",
-  "last_daily": "2026-12-20T06:30:00+01:00",
+  "last_check": "2026-12-21T06:30:00+01:00",
+  "last_daily": "2026-12-21T06:30:00+01:00",
   "seen": [
     "CVE-2026-109618",
     "CVE-2026-109619",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmiljöverket AI FOI flood",
+    "Arbetsmilj\u00f6verket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2356,6 +2356,20 @@
     "Metis Andromeda unauthorized minting 25975 METIS Dec 20 2026",
     "DexFi DexFinance beacon upgrade exploit 1.2M Dec 20 2026",
     "Wallstreet Nan Jen Natural Gas QSR24h claims Dec 20 2026",
-    "Eclipse Procurement Processing Alduin Auto Controle Savoyard claims Dec 20 2026"
+    "Eclipse Procurement Processing Alduin Auto Controle Savoyard claims Dec 20 2026",
+    "daily-2026-12-21",
+    "CVE-2026-127227",
+    "Keycloak identity brokering auth bypass Dec 20 2026",
+    "massimotest2028 gemini-cli genesis-world PR CI attack Dec 20 2026",
+    "Australia Department of Home Affairs cyber incident Dec 20 2026",
+    "KHNP 17000 employees breach Dec 20 2026",
+    "HRD Korea 80839 users breach Dec 20 2026",
+    "Spirals MDCARE Vision Infonet claim Dec 21 2026",
+    "Sector16 Artem Revenskii Digit 100 months sentence Dec 20 2026",
+    "ARTEX prompt injection RCE honeypots Dec 21 2026",
+    "Kai Finance Sui 448K exploit Dec 20 2026",
+    "US Senate FISA 702 short-term renewal Dec 20 2026",
+    "Kirsten Davies National Cyber Director nomination stall Dec 20 2026",
+    "HKMA repeat bank cyber checks post-quantum group Dec 20 2026"
   ]
 }
