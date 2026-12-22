@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-22T11:28:40.011Z",
+  "last_check": "2026-12-22T17:32:37.884Z",
   "last_daily": "2026-12-22T05:32:06.514Z",
   "seen": [
     "CVE-2026-109618",
@@ -2421,6 +2421,17 @@
     "GHSA-8m22-f4hp-hpp4",
     "OpenWrt 25.12.7 uhttpd CVSS 9.8 root RCE",
     "GCP-2026-101",
-    "Vimm's Lair hacked Installer-setup.exe Dec 22 2026"
+    "Vimm's Lair hacked Installer-setup.exe Dec 22 2026",
+    "Intraday 2026-12-22-1830",
+    "SNYK-PYTHON-PYMILVUS-24652750",
+    "pymilvus 3.0.6 sre-ci-robot PyPI Dec 22 2026",
+    "USPS confirmed cyberattack The Cabal Dec 22 2026",
+    "AdvancedMD healthcare platform outage 65000 practitioners Dec 22 2026",
+    "Hunt.io AI agents 130 US EU defense suppliers Dec 22 2026",
+    "Erkapharm Russian pharmacy chains cyberattack Dec 22 2026",
+    "Archetyp Market admin 9 years Frankfurt Dec 22 2026",
+    "Vercel skills.sh LeaderboardCoup 9100 EtherHiding Dec 22 2026",
+    "Cloudflare REACT IR 3000 percent AOF Dec 22 2026",
+    "CERT-SE holiday readiness Dec 22 2026"
   ]
 }
