@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-22T17:32:37.884Z",
+  "last_check": "2026-12-22T23:33:22.667Z",
   "last_daily": "2026-12-22T05:32:06.514Z",
   "seen": [
     "CVE-2026-109618",
@@ -2432,6 +2432,17 @@
     "Archetyp Market admin 9 years Frankfurt Dec 22 2026",
     "Vercel skills.sh LeaderboardCoup 9100 EtherHiding Dec 22 2026",
     "Cloudflare REACT IR 3000 percent AOF Dec 22 2026",
-    "CERT-SE holiday readiness Dec 22 2026"
+    "CERT-SE holiday readiness Dec 22 2026",
+    "Intraday 2026-12-23-0030",
+    "CISA KEV CVE-2026-138442 Dec 22 2026",
+    "CISA KEV CVE-2026-145459 Dec 22 2026",
+    "Dicker Data Microsoft CSP TAP MFA bypass Dec 22 2026",
+    "Sompo Japan Insurance Scala Communications 27.57M breach Dec 22 2026",
+    "Unit42 Mirth Connect CVE-2026-128050 ITW exploitation Dec 22 2026",
+    "UK Labour Party confirms member data accessed Dec 22 2026",
+    "Unit42 Israel Tax Authority RMM phishing Operation Fake Badge Dec 22 2026",
+    "Prime Market AI-built darkweb drug platform BKA ZIT Dec 22 2026",
+    "FBI Su Yuanmiao crypto investment fraud extradition Dec 22 2026",
+    "Cloudflare Autonomous WAF Dec 22 2026"
   ]
 }
