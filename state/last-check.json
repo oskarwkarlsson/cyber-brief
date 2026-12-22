@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-22T05:32:06.514Z",
+  "last_check": "2026-12-22T11:28:40.011Z",
   "last_daily": "2026-12-22T05:32:06.514Z",
   "seen": [
     "CVE-2026-109618",
@@ -2408,6 +2408,19 @@
     "senate-ai-chip-export-bills-2026-12-21",
     "sfs-2026-2149-sweden-nis2",
     "meta-microsoft-pqc-2027-2026-12-21",
-    "microsoft-cyberstrikeai-artex-2026-12-21"
+    "microsoft-cyberstrikeai-artex-2026-12-21",
+    "Intraday 2026-12-22-1230",
+    "CVE-2026-144980",
+    "CVE-2026-139968",
+    "CVE-2026-154040",
+    "CVE-2026-150519",
+    "JPCERT-AT-2026-0042",
+    "Movable Type 9.3.3 active exploitation Dec 22 2026",
+    "GHSA-788h-w5m4-j5xv",
+    "GHSA-p2hf-3hpj-hfpc",
+    "GHSA-8m22-f4hp-hpp4",
+    "OpenWrt 25.12.7 uhttpd CVSS 9.8 root RCE",
+    "GCP-2026-101",
+    "Vimm's Lair hacked Installer-setup.exe Dec 22 2026"
   ]
 }
