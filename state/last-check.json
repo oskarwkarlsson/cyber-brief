@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-23T17:32:11.898Z",
+  "last_check": "2026-12-23T23:36:10.261Z",
   "last_daily": "2026-12-23T05:28:55.155Z",
   "seen": [
     "CVE-2026-109618",
@@ -2479,6 +2479,22 @@
     "DarkSword Coruna 9 news sites Khaleej Times iVerify Dec 23 2026",
     "Censys PentestCode AI 5 download sites Vimms Lair Dec 23 2026",
     "Acronis TRU WA Sync WA Extractor WhatsApp APAC Dec 23 2026",
-    "Eclypsium InfraTrust Dec 2026 report AI agents"
+    "Eclypsium InfraTrust Dec 2026 report AI agents",
+    "Intraday 2026-12-24-0030",
+    "CVE-2026-156441",
+    "CVE-2026-156442",
+    "CISA KEV Dec 23 2026 CatDV Movable Type",
+    "QuickFetch DigiCert Barnes & Noble Clarip TransPerfect Dec 23 2026",
+    "Casio Yotpo breach 1.35M Dec 23 2026",
+    "Omaha confirms INC ransomware extortion Dec 23 2026",
+    "SyncPress WordPress Netskope Dec 23 2026",
+    "Carnegie Mellon Duke AI-assisted cyberattacks Dec 23 2026",
+    "Unit42 352 fake repos SalatStealer Remus Dec 23 2026",
+    "Unit42 ClickFix dual .NET loaders Taskmgr Dec 23 2026",
+    "Australia federal agencies ASIC holiday pause Dec 23 2026",
+    "MoneyGram NY DFS 5M settlement Dec 23 2026",
+    "Rhysida Merit Software claim Dec 23 2026",
+    "N0n Fowler Financial Ardagh Financial claims Dec 23 2026",
+    "Global Secret Group Allied Moulded Products claim Dec 23 2026"
   ]
 }
