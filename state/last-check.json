@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-23T05:28:55.155Z",
+  "last_check": "2026-12-23T11:36:50.842Z",
   "last_daily": "2026-12-23T05:28:55.155Z",
   "seen": [
     "CVE-2026-109618",
@@ -2456,6 +2456,16 @@
     "JPCERT weekly report 2026-12-23 CVE-2026-142748",
     "HKCERT Edge WebSphere Dec 23 2026",
     "Guitar Center 4.3M cards Black Friday Dec 22 2026",
-    "FTC sues Roblox Dec 22 2026"
+    "FTC sues Roblox Dec 22 2026",
+    "Intraday 2026-12-23-1230",
+    "CVE-2026-13403",
+    "CVE-2026-107105",
+    "CVE-2026-107101",
+    "Trellix HX zero-day ENISA KEV Dec 23 2026",
+    "Voya Financial breach 8400 advisors SSNs Dec 23 2026",
+    "ScyllaDB Scylla Cloud re-intrusion unrevoked Jenkins credentials NebuSec Dec 22-23 2026",
+    "Petbarn database breach Australia Dec 23 2026",
+    "Supre checkout card skimmer Australia Dec 23 2026",
+    "Nomad Bridge Alexander Gurevich guilty plea Dec 23 2026"
   ]
 }
