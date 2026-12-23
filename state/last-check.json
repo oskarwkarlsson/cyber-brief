@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-23T11:36:50.842Z",
+  "last_check": "2026-12-23T17:32:11.898Z",
   "last_daily": "2026-12-23T05:28:55.155Z",
   "seen": [
     "CVE-2026-109618",
@@ -2466,6 +2466,19 @@
     "ScyllaDB Scylla Cloud re-intrusion unrevoked Jenkins credentials NebuSec Dec 22-23 2026",
     "Petbarn database breach Australia Dec 23 2026",
     "Supre checkout card skimmer Australia Dec 23 2026",
-    "Nomad Bridge Alexander Gurevich guilty plea Dec 23 2026"
+    "Nomad Bridge Alexander Gurevich guilty plea Dec 23 2026",
+    "Intraday 2026-12-23-1830",
+    "CVE-2026-155101",
+    "MongoDB Ops Manager CVE-2026-155101 Dec 23 2026",
+    "CVE-2026-142621",
+    "Grafana SQL Expressions CVE-2026-142621 Dec 23 2026",
+    "Cegid CRB CSB cyberattack Qonto Dec 23 2026",
+    "Fidelity International UK personal investing breach Dec 23 2026",
+    "Redis stolen credentials unauthorized access update Dec 22-23 2026",
+    "itch.io pre-2015 data breach Dec 23 2026",
+    "DarkSword Coruna 9 news sites Khaleej Times iVerify Dec 23 2026",
+    "Censys PentestCode AI 5 download sites Vimms Lair Dec 23 2026",
+    "Acronis TRU WA Sync WA Extractor WhatsApp APAC Dec 23 2026",
+    "Eclypsium InfraTrust Dec 2026 report AI agents"
   ]
 }
