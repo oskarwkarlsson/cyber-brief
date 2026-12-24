@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-24T05:32:08.097Z",
+  "last_check": "2026-12-24T11:30:01.988Z",
   "last_daily": "2026-12-24T05:32:08.097Z",
   "seen": [
     "CVE-2026-109618",
@@ -2506,6 +2506,13 @@
     "huntio-aerospace-defense-ai-campaign",
     "su-yuanmiao-shunda-park-extradition",
     "japan-active-cyber-defense-law-review-2026-12",
-    "daily-2026-12-24"
+    "daily-2026-12-24",
+    "CVE-2026-139968 active exploitation JPCERT Dec 24 2026",
+    "CVE-2026-159194",
+    "Forgejo Codeberg Actions zero-day Dec 2026",
+    "CVE-2026-126983",
+    "ADV260003 Windows SMB AES-GMAC signing bypass",
+    "JFrog 40+ Hugging Face repos fal.ai Dec 2026",
+    "Intraday 2026-12-24-1230"
   ]
 }

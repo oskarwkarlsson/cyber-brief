@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">
+<title>Cyber Brief · 2026-12-24 12:30 Intraday alert</title><link rel="stylesheet" href="../style.css?v=1"></head><body><main>
+<header class="topbar"><a class="brand" href="../">Oskar's Cyber Brief</a><a class="date" href="../">&larr; All briefs</a></header>
+<div class="masthead"><div class="kicker">Thursday, December 24, 2026 · 12:30 · Intraday alert</div><h1>JPCERT flags active exploitation of Movable Type CVE-2026-139968, Forgejo CVSS 9.9 Actions zero-day hits Codeberg, Microsoft warns of unpatched Windows SMB AES-GMAC signing bypass, and JFrog exposes 40+ Hugging Face repos probing fal.ai</h1></div>
+<div class="kicker">Top stories</div>
+<section class="hero">
+<article class="story vul"><span class="chip">Vulns</span><h3>JPCERT flags active exploitation of Movable Type CVE-2026-139968</h3><p>JPCERT/CC updated advisory <b>JPCERT-AT-2026-0042</b> on December 24 citing Six Apart: in addition to <code>CVE-2026-144980</code>, in-the-wild attacks exploiting <b>CVE-2026-139968</b> (arbitrary Perl code execution or sensitive data exposure) have now been observed. On-prem Movable Type 9.3.2 / 9.0.12 / 8.8.8 and earlier (Premium 9.3.2 / 9.0.12 / 2.20 and earlier, plus EOL 5.1+ versions) are affected; update to 9.3.3 / 9.0.13 / 8.8.9 immediately, restrict <code>mt.cgi</code> and <code>mt-data-api.cgi</code>, and run compromise checks.</p><a href="https://www.jpcert.or.jp/at/2026/at260042.html">JPCERT/CC &rarr;</a></article>
+<article class="story vul"><span class="chip">Vulns</span><h3>Forgejo CVSS 9.9 Actions zero-day (CVE-2026-159194) exploited on Codeberg</h3><p>MITRE updated <b>CVE-2026-159194</b> (CVSS 3.1 <b>9.9</b>, CWE-843) on December 24: <b>Forgejo</b> before 15.0.15 and 16.x before 17.0.5 allows an authenticated user to create a pull request targeting an unintended Git reference as a base branch, executing an attacker-supplied workflow on <code>pull_request_target</code> with access to repository Actions secrets. Exploited in the wild against Forgejo's own organization on Codeberg; patch to 15.0.15 or 17.0.5, or set <code>ENABLED=false</code> under <code>[actions]</code>.</p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159194">CVE.org &rarr;</a></article>
+<article class="story vul"><span class="chip">Vulns</span><h3>Microsoft warns of unpatched Windows SMB 3.1.1 AES-GMAC signing bypass</h3><p>Microsoft advisory <b>ADV260003</b> (<b>CVE-2026-126983</b>, CVSS 7.4, CWE-323) discloses an unpatched nonce-reuse flaw in Windows 11 (23H2 to 26H2) and Windows Server 2022/2025 when SMB Multichannel binds a session while retaining the AES-GMAC signing key. A MitM attacker can forge valid SMB signatures to read, modify, or delete files without a server account. Reported by Samba (already patched in 4.25.3 / 4.24.10 / 4.23.14); Microsoft advises enforcing SMB encryption, disabling AES-GMAC, or disabling SMB Multichannel until a patch ships (RDMA systems must use SMB encryption only to avoid Bug Check 0x27).</p><a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003">Microsoft MSRC &rarr;</a></article>
+<article class="story ai"><span class="chip">AI/Cloud</span><h3>JFrog exposes 40+ malicious Hugging Face repos probing AI cloud fal.ai</h3><p>JFrog Security Research uncovered a coordinated December 20 campaign across two Hugging Face accounts (newly created <code>reyaelora7976</code> and <code>introvoyz041</code>, active since July 2023) hosting 40+ systematically named repositories with malicious Python pickle payloads, malformed SafeTensors objects, and SSRF/injection probes, plus a Hugging Face Space (<code>brandkit-site</code>) running browser-based recon against internal services and cloud metadata endpoints. Indicators point to LoRA model ingestion pipelines at <b>fal.ai</b> as the intended target.</p><a href="https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/">JFrog Research &rarr;</a></article>
+</section>
+<section class="area vul"><h2><span class="chip">Vulns</span>Actively exploited &amp; critical vulns</h2><ul>
+<li><b>Movable Type <code>CVE-2026-139968</code> (active exploitation):</b> JPCERT/CC and Six Apart confirmed in-the-wild attacks exploiting <code>CVE-2026-139968</code> alongside <code>CVE-2026-144980</code>; patch to 9.3.3 / 9.0.13 / 8.8.9 (Premium 9.3.3 / 9.0.13 / 2.21) and check for compromise. <a href="https://www.jpcert.or.jp/at/2026/at260042.html">JPCERT/CC</a></li>
+<li><b>Forgejo Actions <code>CVE-2026-159194</code> (CVSS 9.9, exploited):</b> Unintended Git-ref base branch in pull requests lets authenticated users run arbitrary <code>pull_request_target</code> workflows and read Actions secrets; exploited against Forgejo on Codeberg and fixed in 15.0.15 and 17.0.5. <a href="https://www.cve.org/CVERecord?id=CVE-2026-159194">CVE.org</a></li>
+<li><b>Windows SMB 3.1.1 <code>CVE-2026-126983</code> (unpatched, ADV260003):</b> AES-GMAC nonce reuse across SMB Multichannel session binds lets MitM attackers forge signed traffic on Windows 11 23H2 to 26H2 and Server 2022/2025; no Windows patch yet, three mitigations published. <a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003">Microsoft MSRC</a>, <a href="https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/">BleepingComputer</a></li>
+</ul></section>
+<section class="area inc"><h2><span class="chip">Incidents</span>Incidents &amp; breaches</h2><ul>
+<li class="empty">Quiet.</li>
+</ul></section>
+<section class="area ta"><h2><span class="chip">Actors</span>Threat actors</h2><ul>
+<li class="empty">Quiet.</li>
+</ul></section>
+<section class="area vec"><h2><span class="chip">Vectors</span>New attack vectors &amp; techniques</h2><ul>
+<li><b>AI model-ingestion pipeline probing via Hugging Face:</b> Operator combined 40+ LoRA test repos (malicious pickle deserialization, malformed SafeTensors, SSRF/injection probes) with a Hugging Face Space (<code>brandkit-site</code>) probing internal services and cloud metadata endpoints across both a burner account and a 2023 contributor account. <a href="https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/">JFrog Research</a></li>
+</ul></section>
+<section class="area ai"><h2><span class="chip">AI/Cloud</span>AI &amp; cloud security</h2><ul>
+<li><b>Malicious Hugging Face repos targeting fal.ai LoRA backend:</b> JFrog linked accounts <code>reyaelora7976</code> and <code>introvoyz041</code> to 40+ test repositories probing backend LoRA ingestion, unsafe deserialization, and AWS/GCP metadata access. <a href="https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/">JFrog Research</a></li>
+</ul></section>
+<section class="area cry"><h2><span class="chip">Crypto</span>Crypto &amp; fraud</h2><ul>
+<li class="empty">Quiet.</li>
+</ul></section>
+<section class="area pol"><h2><span class="chip">Policy</span>Policy &amp; regulation</h2><h4>US</h4><ul>
+<li class="empty">Quiet.</li>
+</ul><h4>EU &amp; Sweden</h4><ul>
+<li class="empty">Quiet.</li>
+</ul><h4>Asia</h4><ul>
+<li class="empty">Quiet.</li>
+</ul></section>
+<section class="area mkt"><h2><span class="chip">Markets</span>Cyber markets &amp; deals</h2><ul>
+<li class="empty">Quiet.</li>
+</ul></section>
+<section class="area yt"><h2><span class="chip">Channels</span>From your channels</h2><ul>
+<li class="empty">Quiet.</li>
+</ul></section>
+<section class="area acc"><h2><span class="chip">X</span>From the accounts you follow</h2><ul>
+<li><b>@jpcert:</b> Updated <code>JPCERT-AT-2026-0042</code> warning that attacks exploiting Movable Type <code>CVE-2026-139968</code> are now observed alongside <code>CVE-2026-144980</code>. <a href="https://x.com/jpcert/status/2136009649275195394">X</a></li>
+<li><b>@BleepinComputer:</b> Highlighted Microsoft's temporary mitigations for the unpatched Windows SMB 3.1.1 AES-GMAC signing bypass (<code>CVE-2026-126983</code>). <a href="https://x.com/BleepinComputer/status/2136052062999683284">X</a></li>
+<li><b>@vxunderground:</b> Shared field observations on spotting LLM-written ("vibe coded") malware across daily sample feeds. <a href="https://x.com/vxunderground/status/2136041635473445103">X</a></li>
+</ul></section>
+<section class="area pot"><h2><span class="chip">New</span>New potentials</h2><ul>
+<li class="empty">Quiet.</li>
+</ul></section>
+<p class="note">Intraday alert covering 06:30 to 12:30 CET (2026-12-24T05:32Z to 2026-12-24T11:30Z). Already-covered stories (Trellix HX ENISA KEV, Quantum CatDV, MongoDB Ops Manager, Anthropic OSS Scanner) omitted. Source gaps: BleepingComputer, SecurityWeek, and Cisco Talos RSS returned HTTP 403 (covered via X and web search); Ars Technica Security RSS returned HTTP 404; Microsoft Security Blog RSS timed out.</p>
+<footer><a href="../">&larr; All briefs</a></footer></main></body></html>
