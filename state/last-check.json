@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-24T11:30:01.988Z",
+  "last_check": "2026-12-24T17:27:58.257Z",
   "last_daily": "2026-12-24T05:32:08.097Z",
   "seen": [
     "CVE-2026-109618",
@@ -2513,6 +2513,12 @@
     "CVE-2026-126983",
     "ADV260003 Windows SMB AES-GMAC signing bypass",
     "JFrog 40+ Hugging Face repos fal.ai Dec 2026",
-    "Intraday 2026-12-24-1230"
+    "Intraday 2026-12-24-1230",
+    "PaperCut NG MF AI-assisted zero-day Dec 24 2026",
+    "KFC Japan third-party cloud breach 17.45M Dec 24 2026",
+    "Guardio Labs PartyLine 300+ payment pages WebRTC skimmer Dec 24 2026",
+    "Pentagon cyber effects as a service offensive cyber strategy Dec 24 2026",
+    "Chainalysis DPRK crypto laundering 2023-2026 Dec 24 2026",
+    "Intraday 2026-12-24-1830"
   ]
 }
