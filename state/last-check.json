@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-25T11:36:19.092Z",
+  "last_check": "2026-12-25T17:29:34.433Z",
   "last_daily": "2026-12-25T05:37:54.245Z",
   "seen": [
     "CVE-2026-109618",
@@ -2554,6 +2554,13 @@
     "https://security-tracker.debian.org/tracker/CVE-2026-159651",
     "https://safedep.io/blog/adoptium-ci-secrets",
     "https://seclists.org/oss-sec/2026/q4/1329",
-    "https://www.gendigital.com/blog/insights/research/lazarus-blindingcan-attack-chain"
+    "https://www.gendigital.com/blog/insights/research/lazarus-blindingcan-attack-chain",
+    "Intraday 2026-12-25-1830",
+    "Coinbase Christmas Day deposit processing bug exploit Dec 25 2026",
+    "GHSA-ppcf-545x-q33p",
+    "PKSA-spqx-vywz-bqz9",
+    "Adminer 6.3.4 PDO PostgreSQL NUL byte pre-auth RCE Dec 25 2026",
+    "https://x.com/CoinbaseSupport/status/2136434487609184487",
+    "https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p"
   ]
 }
