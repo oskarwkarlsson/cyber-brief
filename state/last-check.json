@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-25T05:37:54.245Z",
+  "last_check": "2026-12-25T11:36:19.092Z",
   "last_daily": "2026-12-25T05:37:54.245Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmilj\u00f6verket AI FOI flood",
+    "Arbetsmiljöverket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2542,6 +2542,18 @@
     "Anthropic OSS Scanner 21000 fixes",
     "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
     "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-    "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+    "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "Intraday 2026-12-25-1230",
+    "CVE-2026-159651",
+    "anacron Debian Ubuntu root backdoor Dec 25 2026",
+    "Eclipse Adoptium Temurin 17 CI secrets signing key leak Dec 24-25 2026",
+    "wolfSSL 5.9.4 5.9.6 mTLS client cert bypass no CVE Dec 24-25 2026",
+    "Lazarus rewritten BLINDINGCAN Gen Digital Japan Dec 25 2026",
+    "HelloFresh Group AI powered methods customer data breach Dec 24-25 2026",
+    "emperador Instacart claim Dec 25 2026",
+    "https://security-tracker.debian.org/tracker/CVE-2026-159651",
+    "https://safedep.io/blog/adoptium-ci-secrets",
+    "https://seclists.org/oss-sec/2026/q4/1329",
+    "https://www.gendigital.com/blog/insights/research/lazarus-blindingcan-attack-chain"
   ]
 }
