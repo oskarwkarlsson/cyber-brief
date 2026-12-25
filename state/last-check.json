@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-24T23:36:20.896Z",
-  "last_daily": "2026-12-24T05:32:08.097Z",
+  "last_check": "2026-12-25T05:37:54.245Z",
+  "last_daily": "2026-12-25T05:37:54.245Z",
   "seen": [
     "CVE-2026-109618",
     "CVE-2026-109619",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmiljöverket AI FOI flood",
+    "Arbetsmilj\u00f6verket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2527,6 +2527,21 @@
     "Falcon Conduent claim Dec 24 2026",
     "Redwire Intermountain Regence Premier claims Dec 24 2026",
     "Interlock DeQueen Public School claim Dec 24 2026",
-    "Intraday 2026-12-25-0030"
+    "Intraday 2026-12-25-0030",
+    "PaperCut NG/MF AI-assisted zero-days",
+    "KFC Japan 17.45M breach",
+    "Singapore NHG Health 1.1M breach",
+    "Forgejo Actions Codeberg",
+    "ADV260003",
+    "JFrog Hugging Face fal.ai",
+    "PartyLine WebRTC skimmer",
+    "Butter Network Router V3 $3.2M",
+    "Calif.io iOS AirDrop",
+    "ScyllaDB Cloud SSRF Jenkins breach",
+    "Pentagon cyber effects as a service",
+    "Anthropic OSS Scanner 21000 fixes",
+    "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+    "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+    "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
   ]
 }
