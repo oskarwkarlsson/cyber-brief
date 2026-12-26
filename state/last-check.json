@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-25T23:33:21.082Z",
+  "last_check": "2026-12-26T05:35:04.240Z",
   "last_daily": "2026-12-25T05:37:54.245Z",
   "seen": [
     "CVE-2026-109618",
@@ -2561,6 +2561,11 @@
     "PKSA-spqx-vywz-bqz9",
     "Adminer 6.3.4 PDO PostgreSQL NUL byte pre-auth RCE Dec 25 2026",
     "https://x.com/CoinbaseSupport/status/2136434487609184487",
-    "https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p"
+    "https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p",
+    "CVE-2026-160086",
+    "CVE-2026-160087",
+    "CVE-2026-160090",
+    "CVE-2026-160093",
+    "CVE-2026-160131"
   ]
 }
