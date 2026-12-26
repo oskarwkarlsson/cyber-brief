@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-26T17:26:54.944Z",
+  "last_check": "2026-12-26T23:35:52.282Z",
   "last_daily": "2026-12-25T05:37:54.245Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmiljöverket AI FOI flood",
+    "Arbetsmilj\u00f6verket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2582,6 +2582,13 @@
     "ThreatLocker 30x ARTEX exploit alerts Dec 26 2026",
     "Coinbase exploit 604k Bybit freeze Darcy Dec 26 2026",
     "Exodus Seguros Banorte Afirme GNP claim Dec 26 2026",
-    "TheGentlemen Calbee Licking Heights Lueder Blue Stone RD Logic MVZ Laim claim Dec 26 2026"
+    "TheGentlemen Calbee Licking Heights Lueder Blue Stone RD Logic MVZ Laim claim Dec 26 2026",
+    "Intraday 2026-12-27-0030",
+    "Blackboard LMS global security incident Dec 26 2026",
+    "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+    "MOTT.ADB CloudSEK Android ADB botnet",
+    "The Block Coinbase 81.4M USDC 5M cbBTC CoW",
+    "Kali Linux 2026.4",
+    "Push Security Public Breach Census 2026"
   ]
 }
