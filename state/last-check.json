@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-26T05:35:04.240Z",
+  "last_check": "2026-12-26T11:27:37.067Z",
   "last_daily": "2026-12-25T05:37:54.245Z",
   "seen": [
     "CVE-2026-109618",
@@ -2566,6 +2566,16 @@
     "CVE-2026-160087",
     "CVE-2026-160090",
     "CVE-2026-160093",
-    "CVE-2026-160131"
+    "CVE-2026-160131",
+    "Intraday 2026-12-26-1230",
+    "Nexi 42000 transactions card CVV breach Dec 2026",
+    "Electrolux Australia 5 brand stores card skimmer Sept-Dec 2026",
+    "Supre 32000 KghRtc QuickFetch WebRTC skimmer Dec 26 2026",
+    "Roland Berger Sanguis Directus CMS claim Dec 26 2026",
+    "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali",
+    "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/",
+    "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
+    "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
+    "https://www.ransomware.live/id/Uk9MQU5EIEJFUkdFUkBTYW5ndWlz"
   ]
 }
