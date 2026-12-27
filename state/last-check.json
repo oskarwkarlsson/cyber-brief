@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-26T23:35:52.282Z",
-  "last_daily": "2026-12-25T05:37:54.245Z",
+  "last_check": "2026-12-27T05:30:37.298Z",
+  "last_daily": "2026-12-27T05:30:37.298Z",
   "seen": [
     "CVE-2026-109618",
     "CVE-2026-109619",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmilj\u00f6verket AI FOI flood",
+    "Arbetsmiljöverket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2589,6 +2589,17 @@
     "MOTT.ADB CloudSEK Android ADB botnet",
     "The Block Coinbase 81.4M USDC 5M cbBTC CoW",
     "Kali Linux 2026.4",
-    "Push Security Public Breach Census 2026"
+    "Push Security Public Breach Census 2026",
+    "Daily 2026-12-27",
+    "INTERPOL HAECHI VII 142M Dec 2026",
+    "https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets",
+    "Censys WordPress file-upload university firewall 351366",
+    "Wired AI patch cadence iOS 798 vulns 2026",
+    "Team13 ORIX Asia Capital ChemPartner Shanghai EZI HBN claim Dec 27 2026",
+    "malwrhunter Mongolia Chinese APT Dec 25 2026",
+    "troyhunt weekly 536",
+    "vxunderground Chromium ABE Lazarus",
+    "GenThreatLabs new potential",
+    "sansecio new potential"
   ]
 }
