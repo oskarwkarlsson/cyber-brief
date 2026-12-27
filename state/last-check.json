@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-27T05:30:37.298Z",
+  "last_check": "2026-12-27T11:36:10.056Z",
   "last_daily": "2026-12-27T05:30:37.298Z",
   "seen": [
     "CVE-2026-109618",
@@ -2600,6 +2600,20 @@
     "troyhunt weekly 536",
     "vxunderground Chromium ABE Lazarus",
     "GenThreatLabs new potential",
-    "sansecio new potential"
+    "sansecio new potential",
+    "Intraday 2026-12-27-1230",
+    "CSIRT Italia ACN CVE-2026-126983 exploited Dec 26 2026",
+    "ZeroTier controller keys breach Dec 18-22 2026",
+    "CVE-2026-80428",
+    "ILIAS VulnCheck KEV Dec 26 2026",
+    "Open Mercato CI secrets leak Dec 26 2026",
+    "Caixin AI attacks 50 Chinese payment firms Dec 2026",
+    "Serrala Achmea Menzis DELA 350000 Dec 2026",
+    "CleverReach breach DKIM OAuth Dec 22 2026",
+    "Mynaportal Digital Agency 300000 Dec 25 2026",
+    "Japan Post Bank international remittance 45000 Dec 2026",
+    "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
+    "https://nos.nl/l/2645329",
+    "https://www.digital.go.jp/en/press/20261225_01"
   ]
 }
