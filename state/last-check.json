@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-27T11:36:10.056Z",
+  "last_check": "2026-12-27T17:28:53.000Z",
   "last_daily": "2026-12-27T05:30:37.298Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmiljöverket AI FOI flood",
+    "Arbetsmilj\u00f6verket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2614,6 +2614,12 @@
     "Japan Post Bank international remittance 45000 Dec 2026",
     "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
     "https://nos.nl/l/2645329",
-    "https://www.digital.go.jp/en/press/20261225_01"
+    "https://www.digital.go.jp/en/press/20261225_01",
+    "Intraday 2026-12-27-1830",
+    "Vodafone UK breach under 25000 bank details Dec 22 2026",
+    "Rogers support platform breach Dec 20 2026",
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "troyhunt vibe-coded backwards Dec 27"
   ]
 }
