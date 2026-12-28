@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-28T05:35:51.556Z",
+  "last_check": "2026-12-28T11:29:41.000Z",
   "last_daily": "2026-12-28T05:35:51.556Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmiljöverket AI FOI flood",
+    "Arbetsmilj\u00f6verket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2635,6 +2635,13 @@
     "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
     "https://www.blackboard.com/outage-updates",
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "HOL hol.org new potential"
+    "HOL hol.org new potential",
+    "GHSA-qpc4-4j9q-wc9g",
+    "Cacti nginx logout.php admin bypass Dec 27 2026",
+    "Vodafone digital business AP update Dec 28",
+    "Bunnings all online customers email Dec 27 2026",
+    "Dutch court Meta glasses ban Dec 28",
+    "Cloudflare RPKI RIPE trust anchor post-mortem",
+    "Intraday 2026-12-28-1230"
   ]
 }

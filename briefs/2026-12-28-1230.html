@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">
+<title>Cyber Brief · 2026-12-28 12:30</title><link rel="stylesheet" href="../style.css?v=1"></head><body><main>
+<header class="topbar"><a class="brand" href="../">Oskar's Cyber Brief</a><a class="date" href="../">&larr; All briefs</a></header>
+<div class="masthead"><div class="kicker">Monday, December 28, 2026 · 12:30 · Intraday alert</div><h1>Cacti discloses a critical 9.8 no-login admin-account bypass on common nginx setups with public PoC and no fixed release</h1></div>
+<div class="kicker">Top stories</div>
+<section class="hero">
+<article class="story vul"><span class="chip">Vulns</span><h3>Cacti 1.2.0 to 1.2.31: unauthenticated attacker can create a permanent administrator account</h3><p>The <b>Cacti</b> project published critical advisory <b>GHSA-qpc4-4j9q-wc9g</b> on <b>December 27</b>. Where nginx passes requests to PHP-FPM without checking that the file exists, a path like <code>/cacti/user_admin.php/logout.php/</code> runs the admin page while Cacti's login check sees only the exempt logout page. Rated <b>9.8</b> (8.1 if the nginx configuration is counted as a hurdle). Versions 1.2.0 through 1.2.31 and the develop branch are listed as affected; <b>no fixed release</b> exists yet (1.2.31 is still the latest), only a suggested code change, and <b>proof-of-concept code is public</b>. Reproduced on stock Rocky Linux 9 packaging. Mitigations that blocked it in the researcher's lab: nginx with a file-existence check, or <code>cgi.fix_pathinfo=0</code> in PHP-FPM. No exploitation reported yet and no CVE listed. Cacti has a history of rapid exploitation, so treat internet-exposed instances as urgent.</p><a href="https://github.com/Cacti/cacti/security/advisories">Cacti GitHub advisories (primary) &rarr;</a></article>
+</section>
+<section class="area vul"><h2><span class="chip">Vulns</span>Actively exploited &amp; critical vulns</h2><ul>
+<li><b>Cacti GHSA-qpc4-4j9q-wc9g:</b> 9.8 pre-auth admin creation on nginx + PHP-FPM without file check, PoC public, no release yet (<a href="https://github.com/Cacti/cacti/security/advisories">Cacti advisory</a>, <a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">The Hacker News</a>).</li>
+<li><b>PaperCut NG/MF (context, covered Dec 24-25):</b> fixes for the exploited AI-assisted zero-day chain are due today at 23:00 UTC (00:00 CET Tuesday) for 26.0.8 and 25.0.15; keep servers off the internet until then (<a href="https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/">SecurityWeek</a>).</li>
+</ul></section>
+<section class="area inc"><h2><span class="chip">Incidents</span>Incidents &amp; breaches</h2><ul>
+<li><b>Vodafone UK (update, context):</b> now publicly says "limited parts" of its digital environment were accessed from Dec 22, services taken offline and customers emailed Sunday; no new scale figures (<a href="https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/">AP via SecurityWeek</a>).</li>
+<li><b>Bunnings (update):</b> has emailed all online customers that their e-commerce data (names, contacts, addresses, orders, Flybuys numbers) may have been accessed, as it cannot confirm who else was affected (<a href="https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack">The Guardian</a>).</li>
+</ul></section>
+<section class="area ta"><h2><span class="chip">Actors</span>Threat actors</h2><ul><li class="empty">Quiet.</li></ul></section>
+<section class="area vec"><h2><span class="chip">Vectors</span>New attack vectors &amp; techniques</h2><ul><li class="empty">Quiet.</li></ul></section>
+<section class="area ai"><h2><span class="chip">AI/Cloud</span>AI &amp; cloud security</h2><ul><li class="empty">Quiet.</li></ul></section>
+<section class="area cry"><h2><span class="chip">Crypto</span>Crypto &amp; fraud</h2><ul><li class="empty">Quiet.</li></ul></section>
+<section class="area pol"><h2><span class="chip">Policy</span>Policy &amp; regulation</h2><h4>US</h4><ul><li class="empty">Quiet.</li></ul><h4>EU &amp; Sweden</h4><ul><li>Dutch court bans sales of Meta's smart glasses in the Netherlands over privacy concerns (context) (<a href="https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/">SecurityWeek</a>).</li></ul><h4>Asia</h4><ul><li class="empty">Quiet.</li></ul></section>
+<section class="area mkt"><h2><span class="chip">Markets</span>Cyber markets &amp; deals</h2><ul><li class="empty">Quiet.</li></ul></section>
+<section class="area yt"><h2><span class="chip">Channels</span>From your channels</h2><ul><li class="empty">Quiet.</li></ul></section>
+<section class="area acc"><h2><span class="chip">X</span>From the accounts you follow</h2><ul>
+<li><b>@Cloudflare (context):</b> post-mortem on how RIPE NCC's renewed RPKI trust anchor certificate on Nov 18 caused an RPKI outage for some networks and BGP impact (<a href="https://x.com/Cloudflare">X</a>).</li>
+</ul></section>
+<section class="area pot"><h2><span class="chip">New</span>New potentials</h2><ul><li class="empty">Quiet.</li></ul></section>
+<p class="note">Intraday alert covering 06:35 to 12:30 CET Monday, December 28, 2026. The Cacti advisory is confirmed on the project's GitHub advisory list (published Dec 27); technical details come from the advisory as summarized by The Hacker News; the researcher says the report and reproducer were prepared with Claude's help. No CVE id seen yet. CISA KEV unchanged since Dec 23; no new CISA advisories. BleepingComputer RSS 403 and Ars Technica RSS 404 this run.</p>
+<footer><a href="../">&larr; All briefs</a></footer></main></body></html>
