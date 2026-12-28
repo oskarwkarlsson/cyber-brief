@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-28T11:29:41.000Z",
+  "last_check": "2026-12-28T17:40:00.000Z",
   "last_daily": "2026-12-28T05:35:51.556Z",
   "seen": [
     "CVE-2026-109618",
@@ -2642,6 +2642,25 @@
     "Bunnings all online customers email Dec 27 2026",
     "Dutch court Meta glasses ban Dec 28",
     "Cloudflare RPKI RIPE trust anchor post-mortem",
-    "Intraday 2026-12-28-1230"
+    "Intraday 2026-12-28-1230",
+    "Intraday 2026-12-28-1830",
+    "AdalFlow PyPI 1.1.5-1.1.13 stealer Dec 24 2026",
+    "Springer Nature cyberattack Dec 24 2026",
+    "Krakow city hall cyberattack Dec 23-24 2026",
+    "CCC 40C3 Request Tracker fake warnings Dec 2026",
+    "DVMB Darrois Villey Anubis claim Dec 2026",
+    "CryRaster CryBound npm SafeDep",
+    "Lupovis React2Shell LiteLLM master key 1M virtual key",
+    "Broadcom Mooncrack LiteLLM honeypot Oct 2026",
+    "Anthropic Claude app system scanner removed Dec 28",
+    "Exchange Online basic auth default off Jan 2027",
+    "Coinbase CISO confirms 84.11M Dec 28",
+    "Unit42 agentic offensive frameworks 113%",
+    "zachxbt HZ Chase Senecal thread",
+    "Chainalysis DPRK mixers 2026",
+    "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+    "https://therecord.media/krakow-poland-cyberattack-outages",
+    "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+    "https://therecord.media/france-cyberattack-ransomware-anubis"
   ]
 }
