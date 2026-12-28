@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-28T17:40:00.000Z",
+  "last_check": "2026-12-28T23:30:03.514Z",
   "last_daily": "2026-12-28T05:35:51.556Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmilj\u00f6verket AI FOI flood",
+    "Arbetsmiljöverket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2661,6 +2661,16 @@
     "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
     "https://therecord.media/krakow-poland-cyberattack-outages",
     "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
-    "https://therecord.media/france-cyberattack-ransomware-anubis"
+    "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "CVE-2026-155261",
+    "Rocket RTE Web KEV Dec 28 2026",
+    "University of Arizona cyberattack Dec 24 2026",
+    "https://therecord.media/arizona-cyberattack-university-ai",
+    "Unit42 trojanized gaming emulators Go RAT Dec 28 2026",
+    "Unit42 TRON AML checker shared backend",
+    "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+    "Blackboard confirms breach BleepingComputer Dec 28",
+    "Japan My Number Portal BleepingComputer Dec 28",
+    "Intraday 2026-12-29-0030"
   ]
 }
