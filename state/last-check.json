@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-27T23:31:58.000Z",
-  "last_daily": "2026-12-27T05:30:37.298Z",
+  "last_check": "2026-12-28T05:35:51.556Z",
+  "last_daily": "2026-12-28T05:35:51.556Z",
   "seen": [
     "CVE-2026-109618",
     "CVE-2026-109619",
@@ -2620,6 +2620,21 @@
     "Rogers support platform breach Dec 20 2026",
     "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
     "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-    "troyhunt vibe-coded backwards Dec 27"
+    "troyhunt vibe-coded backwards Dec 27",
+    "Daily 2026-12-28",
+    "Halo2Shell HaloPSA unauthenticated exploit chain hosted instances offline Dec 27 2026",
+    "Mistral AI Vibe sandboxes breach Nov 3-4 2026",
+    "Blackboard LMS SSO configuration issue update Dec 27 2026",
+    "CVE-2026-149118",
+    "CVE-2026-160591",
+    "Google DeepMind Gemini cryptanalysis safeguards Dec 27 2026",
+    "Wasp Ville de Lausanne Il Sole 24 Ore WCB Manitoba claims Dec 27 2026",
+    "gunra Winnitex claims Dec 27 2026",
+    "Whitearmor LyondellBasell claim Dec 27 2026",
+    "https://www.huntress.com/blog/halo2shell-halopsa",
+    "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+    "https://www.blackboard.com/outage-updates",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "HOL hol.org new potential"
   ]
 }
