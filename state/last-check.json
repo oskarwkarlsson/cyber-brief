@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-29T17:29:29.243Z",
+  "last_check": "2026-12-29T23:35:07.998Z",
   "last_daily": "2026-12-29T05:29:33.439Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmilj\u00f6verket AI FOI flood",
+    "Arbetsmiljöverket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2712,6 +2712,16 @@
     "ransomware.live TheGentlemen TSMC IBM AMD claims Dec 29 2026",
     "FSB arrest Russian cybersecurity executive Dec 2026",
     "Yale New Haven Health 7M Dec 2026",
-    "Intraday 2026-12-29-1830"
+    "Intraday 2026-12-29-1830",
+    "Intraday 2026-12-30-0030",
+    "CVE-2026-161211",
+    "CVE-2026-52728",
+    "CVE-2020-15175",
+    "CVE-2026-149358",
+    "Unit42 SysCore Agent InfraSync HTA RMM Dec 29",
+    "PaperCut seven flaws BleepingComputer Dec 29",
+    "Sony PlayStation AI training privacy Dec 29",
+    "Chainalysis DPRK stablecoin 29 minutes",
+    "Krebs 17th birthday"
   ]
 }
