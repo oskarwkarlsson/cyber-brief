@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-29T11:26:24.000Z",
+  "last_check": "2026-12-29T17:29:29.243Z",
   "last_daily": "2026-12-29T05:29:33.439Z",
   "seen": [
     "CVE-2026-109618",
@@ -2700,6 +2700,18 @@
     "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
     "PaperCut CVE-2026-160619 CVE-2026-160620 chain",
     "Citrix Apache vuln root cause SecurityWeek",
-    "Intraday 2026-12-29-1230"
+    "Intraday 2026-12-29-1230",
+    "Google Gemini 4 model code theft Dec 2026",
+    "Wyoming state of emergency cyberattacks Dec 2026",
+    "Livewire GHSA-cj62-77f8-5j8p",
+    "CVE-2026-82515",
+    "CVE-2026-161903",
+    "CVE-2026-161908",
+    "CVE-2026-113588",
+    "CVE-2026-161321",
+    "ransomware.live TheGentlemen TSMC IBM AMD claims Dec 29 2026",
+    "FSB arrest Russian cybersecurity executive Dec 2026",
+    "Yale New Haven Health 7M Dec 2026",
+    "Intraday 2026-12-29-1830"
   ]
 }
