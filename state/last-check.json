@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-29T05:29:33.439Z",
+  "last_check": "2026-12-29T11:26:24.000Z",
   "last_daily": "2026-12-29T05:29:33.439Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmiljöverket AI FOI flood",
+    "Arbetsmilj\u00f6verket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2691,6 +2691,15 @@
     "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
     "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b",
     "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-    "Daily 2026-12-29"
+    "Daily 2026-12-29",
+    "CVE-2026-81735",
+    "UI-TARS MCP servers exploited Dec 2026",
+    "GHSA-h392-jwjc-v348",
+    "Phoenix Contact cyberattack Dec 28 2026",
+    "https://pluto.security/blog/cvss-10-in-bytedance/",
+    "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "PaperCut CVE-2026-160619 CVE-2026-160620 chain",
+    "Citrix Apache vuln root cause SecurityWeek",
+    "Intraday 2026-12-29-1230"
   ]
 }
