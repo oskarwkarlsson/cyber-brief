@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-28T23:30:03.514Z",
-  "last_daily": "2026-12-28T05:35:51.556Z",
+  "last_check": "2026-12-29T05:29:33.439Z",
+  "last_daily": "2026-12-29T05:29:33.439Z",
   "seen": [
     "CVE-2026-109618",
     "CVE-2026-109619",
@@ -2671,6 +2671,26 @@
     "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
     "Blackboard confirms breach BleepingComputer Dec 28",
     "Japan My Number Portal BleepingComputer Dec 28",
-    "Intraday 2026-12-29-0030"
+    "Intraday 2026-12-29-0030",
+    "CVE-2026-160777",
+    "CVE-2026-90436",
+    "Citrix Endpoint Management cloud breach Dec 2026",
+    "Ansible Galaxy compromise Dec 2026",
+    "mailcow SOGo 2026-12b",
+    "PaperCut 26.0.8 25.0.15 Dec 2026",
+    "Lantern VPN exposed signing keys Dec 2026",
+    "Maybank Singapore cyberattack Dec 2026",
+    "Samsung Electronics vendor breach Dec 2026",
+    "Proofpoint completes Varonis acquisition Dec 2026",
+    "Unit42 RMM abuse threat hunting Dec 2026",
+    "ransomware.live Paradox KKR Dec 2026",
+    "ransomware.live Wasp Deloitte Dec 2026",
+    "Lava Security lava.security new potential",
+    "https://www.youtube.com/shorts/VShPYu3RlI4",
+    "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/",
+    "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
+    "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b",
+    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+    "Daily 2026-12-29"
   ]
 }
