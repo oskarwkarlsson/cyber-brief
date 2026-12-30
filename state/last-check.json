@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-30T11:29:37.900Z",
+  "last_check": "2026-12-30T17:36:00.000Z",
   "last_daily": "2026-12-30T05:35:34.914Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmiljöverket AI FOI flood",
+    "Arbetsmilj\u00f6verket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2745,6 +2745,24 @@
     "Intercom integration keys Linktree Pressable Dec 2026",
     "Wyoming fourth state 25 states campaign",
     "Coinbase 87.5M no customer funds Dec 30",
-    "Intraday 2026-12-30-1230"
+    "Intraday 2026-12-30-1230",
+    "CVE-2026-149566",
+    "CVE-2026-94182",
+    "CVE-2026-160616",
+    "CVE-2026-160618",
+    "CVE-2026-160619 KEV Dec 30",
+    "KEV Dec 30 2026 eight adds",
+    "Apache Software Foundation breach Syncope CVE-2026-149407",
+    "CVE-2026-149407",
+    "glibc CVE-2026-136270 OUTPUT_CHARSET",
+    "CaravanCrawler",
+    "Slovakia Government Office cyberattack Dec 29 2026",
+    "Princess Cruises phishing booking data",
+    "RPG Stealer",
+    "CVE-2026-19490 NetScaler SOCRadar 94 sessions",
+    "CVE-2026-19490",
+    "UniFi OS CVE-2026-162355 CVE-2026-162356 CVE-2026-162357",
+    "Cloudflare Radar 2026 bots 94%",
+    "Intraday 2026-12-30-1830"
   ]
 }
