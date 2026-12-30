@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-30T05:35:34.914Z",
+  "last_check": "2026-12-30T11:29:37.900Z",
   "last_daily": "2026-12-30T05:35:34.914Z",
   "seen": [
     "CVE-2026-109618",
@@ -2738,6 +2738,13 @@
     "PlainID",
     "NoxBastion",
     "Anthropic fraud prevention test ended Dec 2026",
-    "Daily 2026-12-30"
+    "Daily 2026-12-30",
+    "P7 iPhone stealer logo C2 iVerify Dec 29 2026",
+    "Oscar Health 8.1M breach Dec 2026",
+    "ezTaxReturn 2.6M breach Dec 2026",
+    "Intercom integration keys Linktree Pressable Dec 2026",
+    "Wyoming fourth state 25 states campaign",
+    "Coinbase 87.5M no customer funds Dec 30",
+    "Intraday 2026-12-30-1230"
   ]
 }
