@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-30T17:36:00.000Z",
+  "last_check": "2026-12-30T23:36:00.000Z",
   "last_daily": "2026-12-30T05:35:34.914Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmilj\u00f6verket AI FOI flood",
+    "Arbetsmiljöverket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2763,6 +2763,13 @@
     "CVE-2026-19490",
     "UniFi OS CVE-2026-162355 CVE-2026-162356 CVE-2026-162357",
     "Cloudflare Radar 2026 bots 94%",
-    "Intraday 2026-12-30-1830"
+    "Intraday 2026-12-30-1830",
+    "Rhode Island Judiciary cyberattack Dec 27 2026",
+    "Action for AIDS Singapore ransom claim Dec 2026",
+    "Bittensor 38M key swap hack Dec 30 2026",
+    "Chainalysis Bittensor SynFutures six DeFi hacks",
+    "Unit42 Roblox desktop store apps canvases.ink",
+    "NSA CISA four algorithms PQC Dec 30 2026",
+    "Intraday 2026-12-31-0030"
   ]
 }
