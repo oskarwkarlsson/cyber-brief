@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-29T23:35:07.998Z",
-  "last_daily": "2026-12-29T05:29:33.439Z",
+  "last_check": "2026-12-30T05:35:34.914Z",
+  "last_daily": "2026-12-30T05:35:34.914Z",
   "seen": [
     "CVE-2026-109618",
     "CVE-2026-109619",
@@ -2722,6 +2722,22 @@
     "PaperCut seven flaws BleepingComputer Dec 29",
     "Sony PlayStation AI training privacy Dec 29",
     "Chainalysis DPRK stablecoin 29 minutes",
-    "Krebs 17th birthday"
+    "Krebs 17th birthday",
+    "CVE-2026-157642",
+    "CVE-2026-137688",
+    "SynkLoader",
+    "Unit42 Com identity extortion Dec 2026",
+    "Tankbar",
+    "Brasil Bitcoin",
+    "Initia",
+    "N0n",
+    "Ikotas Labs",
+    "Pentester.ca",
+    "Matilda and War Memorial Hospital",
+    "HKMA AI-driven Cyber Risks Dec 2026",
+    "PlainID",
+    "NoxBastion",
+    "Anthropic fraud prevention test ended Dec 2026",
+    "Daily 2026-12-30"
   ]
 }
