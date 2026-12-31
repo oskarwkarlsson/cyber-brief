@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-31T11:27:20.783Z",
+  "last_check": "2026-12-31T17:31:05.000Z",
   "last_daily": "2026-12-31T05:34:55.953Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmiljöverket AI FOI flood",
+    "Arbetsmilj\u00f6verket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2888,6 +2888,18 @@
     "Smiggle breach Dec 31",
     "Woolworths 1B hit",
     "MoreMins breach",
-    "https://x.com/i/status/2138433630821396500"
+    "https://x.com/i/status/2138433630821396500",
+    "CVE-2026-132519",
+    "CVE-2026-113897",
+    "d0wnp0ur",
+    "France DGFiP France Titres Dec 31",
+    "European banks 18 BNG Valletta Hanseatic",
+    "Brunello Cucinelli ransom demand Dec 30",
+    "RFEF Fenix",
+    "Vail Resorts HIBP 8.9M",
+    "Homey breach",
+    "https://therecord.media/france-cyberattacks-website-offline",
+    "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
   ]
 }
