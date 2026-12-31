@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-31T05:34:55.953Z",
+  "last_check": "2026-12-31T11:27:20.783Z",
   "last_daily": "2026-12-31T05:34:55.953Z",
   "seen": [
     "CVE-2026-109618",
@@ -2880,6 +2880,14 @@
     "https://x.com/Cloudflare/status/2138289781448597604",
     "https://x.com/vxunderground/status/2138322864852045897",
     "https://wakefield.co/research",
-    "https://docs.taoswap.org/blog/"
+    "https://docs.taoswap.org/blog/",
+    "GitHub Actions workflow compromise flaw Dec 31 2026",
+    "Equifax Australia Pepper Money credentials credit files",
+    "CommSec AU10TIX",
+    "Peter Alexander breach Dec 31",
+    "Smiggle breach Dec 31",
+    "Woolworths 1B hit",
+    "MoreMins breach",
+    "https://x.com/i/status/2138433630821396500"
   ]
 }
