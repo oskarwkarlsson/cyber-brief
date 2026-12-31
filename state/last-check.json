@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-31T17:31:05.000Z",
+  "last_check": "2026-12-31T23:31:49.900Z",
   "last_daily": "2026-12-31T05:34:55.953Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmilj\u00f6verket AI FOI flood",
+    "Arbetsmiljöverket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2900,6 +2900,14 @@
     "Homey breach",
     "https://therecord.media/france-cyberattacks-website-offline",
     "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-    "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+    "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+    "Virginia state of emergency Dec 31",
+    "Brandt Information Services",
+    "Virginia DSS CommonHelp",
+    "Encore AI coding assistant malware",
+    "HijackLoader SnappyClient fake codec portals",
+    "APT42 TAMECAT VHDX December",
+    "https://rogueauthority.org/fake-policy-papers-tamecat-vhdx",
+    "Swiftfender"
   ]
 }
