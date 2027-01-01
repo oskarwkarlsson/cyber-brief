@@ -1,5 +1,5 @@
 {
-  "last_check": "2027-01-01T05:32:26.366Z",
+  "last_check": "2027-01-01T11:32:03.934Z",
   "last_daily": "2027-01-01T05:32:26.366Z",
   "seen": [
     "CVE-2026-109618",
@@ -2936,6 +2936,16 @@
     "Pakistan Bangladesh download-docs",
     "PACMap",
     "Singapore PDPC",
-    "Japan National Cybersecurity Office"
+    "Japan National Cybersecurity Office",
+    "Foxit Admin Console cross-tenant breach Dec 31",
+    "149.88.98.71",
+    "Nuclei templates v10.5.6 stealer nuclei-action@v3",
+    "ProjectDiscovery red team agents out of scope Jan 1",
+    "Zapier Looker breach Mar-Jul 2026",
+    "Datadog Partner Network keys breach Dec 29",
+    "Anthropic Sift chat titles",
+    "https://help.zapier.com/hc/en-us/articles/51564498263181",
+    "https://stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+    "Intraday 2027-01-01-1230"
   ]
 }
