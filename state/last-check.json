@@ -1,5 +1,5 @@
 {
-  "last_check": "2027-01-01T23:32:31.022Z",
+  "last_check": "2027-01-02T05:25:32.477Z",
   "last_daily": "2027-01-01T05:32:26.366Z",
   "seen": [
     "CVE-2026-109618",
@@ -2031,7 +2031,7 @@
     "Hylo bounty USDS",
     "Chainalysis lost bitcoin 1B",
     "HK AI security scanning programme 600 firms",
-    "Arbetsmilj\u00f6verket AI FOI flood",
+    "Arbetsmiljöverket AI FOI flood",
     "Bokusgruppen breach",
     "Region Stockholm ekonomisystem attack",
     "CVE-2026-151154",
@@ -2957,6 +2957,9 @@
     "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2027-01-01_Chis-A-Go-Based-C2-Framework.txt",
     "Liquid RMM Panel FUDLoader",
     "Unit42 fake PDF converter SysCore HTA Jan 1",
-    "Intraday 2027-01-02-0030"
+    "Intraday 2027-01-02-0030",
+    "Whitearmor Clayton Homes claim",
+    "Cuckleaks GreenFi claim",
+    "Unit42 Digger RAT RMM hunting reshare"
   ]
 }
